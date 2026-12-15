@@ -57,3 +57,7 @@ Official 5-language website and global portal for **Shinji Sakiyama (崎山)** �
 
 ### ✉️ Direct Contact
 - **Email**: [shinjisakiyama@gmail.com](mailto:shinjisakiyama@gmail.com)
+
+## About the name "Kapamilya"
+
+"Kapamilya" here is the personal brand of Shinji Sakiyama, named for his family (kapamilya = family). This project is not affiliated with ABS-CBN Corporation or any of its services. All Kapamilya-branded software in this repository is authored by Shinji Sakiyama.
