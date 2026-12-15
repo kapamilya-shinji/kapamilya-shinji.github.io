@@ -4,6 +4,9 @@
 - **GitLab Pages (Primary)**: [https://kapamilya.gitlab.io/](https://kapamilya.gitlab.io/)
 - **GitHub Pages (Mirror)**: [https://kapamilya-shinji.github.io/](https://kapamilya-shinji.github.io/)
 
+> 📢 **お知らせ / Notice (2026-12)**: Kapamilya Serena の開発と更新は、今後 **GitHub** を中心に行います。ソースコードと最新の変更は [github.com/kapamilya-shinji/serena](https://github.com/kapamilya-shinji/serena) をご覧ください。GitHub での配布の準備ができるまで、下のダウンロードリンクは今までどおりです。
+> Kapamilya Serena is now developed and updated mainly on **GitHub**: [github.com/kapamilya-shinji/serena](https://github.com/kapamilya-shinji/serena). Until downloads on GitHub are ready, the download links below stay as they are.
+
 ## Overview (5-Language Global Portal: `ja` / `en` / `tl` / `ceb` / `es`)
 - 🇯🇵 **日本語 (`ja`)**: マグナカルタの継承人と Bantay ng Dangal、その旗の下の歌うたいのウェブサイトへようこそ。
 - 🌏 **English (`en`)**: Welcome to the website of the singer-songwriter under the banner of the Heir of the Magna Carta and Bantay ng Dangal.
