@@ -3737,8 +3737,8 @@
             const dict = translations[currentLang] || translations.ja;
 
             Promise.allSettled([
-                fetch('https://cloudflare-dns.com/dns-query?name=kapamilya.gitlab.io&type=A', { headers: { 'accept': 'application/dns-json' } }).then(function(r) { return r.ok; }),
-                fetch('https://dns.google/resolve?name=kapamilya.gitlab.io&type=A').then(function(r) { return r.ok; })
+                fetch('https://cloudflare-dns.com/dns-query?name=kapamilya-shinji.github.io&type=A', { headers: { 'accept': 'application/dns-json' } }).then(function(r) { return r.ok; }),
+                fetch('https://dns.google/resolve?name=kapamilya-shinji.github.io&type=A').then(function(r) { return r.ok; })
             ]).then(function(results) {
                 const cfOk = results[0] && results[0].status === 'fulfilled' && results[0].value;
                 const ggOk = results[1] && results[1].status === 'fulfilled' && results[1].value;
