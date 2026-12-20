@@ -20,6 +20,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://kapamilya-shinji.github.io/music-news/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kapamilya-shinji.github.io/llms.txt</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>

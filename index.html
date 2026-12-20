@@ -1322,6 +1322,8 @@
                 <li><a href="#software-section" data-i18n="nav_software">2. 開発ソフトウェア（Kapamilya Serena シリーズ）</a></li>
                 <li><a href="#community-section" data-i18n="nav_community">3. 公式メーリングリスト（Serena World）</a></li>
                 <li><a href="#contact-section" data-i18n="nav_contact">4. お問い合わせフォーム</a></li>
+                <li><a href="news/" id="nav-news-apps" data-i18n="nav_news_apps">📰 アプリのお知らせ</a></li>
+                <li><a href="music-news/" id="nav-news-music" data-i18n="nav_news_music">🎵 音楽のお知らせ</a></li>
             </ul>
         </div>
     </nav>
@@ -1461,6 +1463,7 @@
                         <option value="watashi_no_tenshi" lang="ja">『私の天使に捧ぐ歌』</option>
                         <option value="mahal_ko_monogatari" lang="ja">『Mahal koと紡ぐ物語』</option>
                         <option value="egao_no_ko_serena" lang="ja">『笑顔の子セレナ (YouTube Video)』</option>
+                        <option value="toyo_no_shinju_no_asawako_serena" lang="ja">『東洋の真珠のアサワコ・セレナ』</option>
                     </select>
                     <div class="player-step-controls" role="group" aria-label="前の曲・次の曲" data-i18n-aria-label="aria_prevnext">
                         <button type="button" class="player-step-btn" onclick="prevTrack()" data-i18n="player_prev_btn">⏮ 前の曲へ (Previous Track)</button>
@@ -1545,6 +1548,7 @@
                 <li class="track-item"><button type="button" class="track-item-btn" data-track-key="watashi_no_tenshi" aria-pressed="false" onclick="selectTrackFromList('watashi_no_tenshi')"><span lang="ja">『私の天使に捧ぐ歌』</span><span aria-hidden="true">▶</span></button></li>
                 <li class="track-item"><button type="button" class="track-item-btn" data-track-key="mahal_ko_monogatari" aria-pressed="false" onclick="selectTrackFromList('mahal_ko_monogatari')"><span lang="ja">『Mahal koと紡ぐ物語』</span><span aria-hidden="true">▶</span></button></li>
                 <li class="track-item"><button type="button" class="track-item-btn" data-track-key="egao_no_ko_serena" aria-pressed="false" onclick="selectTrackFromList('egao_no_ko_serena')"><span lang="ja">『笑顔の子セレナ』</span><span aria-hidden="true">▶</span></button></li>
+                <li class="track-item"><button type="button" class="track-item-btn" data-track-key="toyo_no_shinju_no_asawako_serena" aria-pressed="false" onclick="selectTrackFromList('toyo_no_shinju_no_asawako_serena')"><span lang="ja">『東洋の真珠のアサワコ・セレナ』</span><span aria-hidden="true">▶</span></button></li>
             </ul>
         </section>
 
@@ -1887,6 +1891,8 @@
                 hero_subtitle: "アカペラの歌を届ける全盲のインディーズシンガー・ソングライター（いわゆる歌うたい）＆ ソフトウェアエンジニア 公式ポータル",
                 hero_quote_sub: "― 最愛の婚約者（生涯の伴侶）セレナと共に新しい家族を築き、アカペラの歌とアクセシビリティの光を世界へ。",
                 unification_title: "マグナカルタの継承人と Bantay ng Dangal、その旗の下の歌うたいのウェブサイトへようこそ。",
+                nav_news_apps: "📰 アプリのお知らせ",
+                nav_news_music: "🎵 音楽のお知らせ",
                 news_link: "📰 お知らせのページを読む（GitHub への移行、ダウンロード、署名について）",
                 skip_player: "音楽プレイヤーへスキップ",
                 skip_software: "開発ソフトウェアへスキップ",
@@ -2111,6 +2117,8 @@
                 hero_subtitle: "Totally Blind A Cappella Indie Singer-Songwriter & Software Engineer — Official Global Portal",
                 hero_quote_sub: "— Building a new family with my beloved fiancée and life partner Serena, bringing a cappella songs and accessibility to the world.",
                 unification_title: "Welcome to the website of the singer-songwriter under the banner of the Heir of the Magna Carta and Bantay ng Dangal.",
+                nav_news_apps: "📰 App news",
+                nav_news_music: "🎵 Music news",
                 news_link: "📰 Read the notice page (moving to GitHub, downloads, app signature)",
                 skip_player: "Skip to music player",
                 skip_software: "Skip to software downloads",
@@ -2335,6 +2343,8 @@
                 hero_subtitle: "Ganap na Bulag na A Cappella Indie Singer-Songwriter at Software Engineer — Opisyal na Portal",
                 hero_quote_sub: "— Magkasama naming binubuo ng aking mahal na kasintahan at mapapangasawang si Serena ang bagong pamilya. Mabuhay at ingat lagi!",
                 unification_title: "Maligayang pagdating sa website ng mang-aawit sa ilalim ng bandila ng Tagapagmana ng Magna Carta at Bantay ng Dangal.",
+                nav_news_apps: "📰 Balita sa app",
+                nav_news_music: "🎵 Balita sa musika",
                 news_link: "📰 Basahin ang pahina ng paunawa (paglipat sa GitHub, download, signature ng app)",
                 skip_player: "Lumaktaw sa music player",
                 skip_software: "Lumaktaw sa mga software download",
@@ -2559,6 +2569,8 @@
                 hero_subtitle: "Hingpit nga Buta nga A Cappella Indie Singer-Songwriter ug Software Engineer — Opisyal nga Tibuok-Kalibutang Portal",
                 hero_quote_sub: "— Uban sa akong pinanggang pangasaw-onon ug kapikas sa kinabuhi nga si Serena, gitukod namo ang among bag-ong pamilya ug gidala ang a cappella nga mga awit ug kahayag sa accessibility sa tibuok kalibutan.",
                 unification_title: "Maayong pag-abot sa website sa mag-aawit ubos sa bandila sa Manununod sa Magna Carta ug Bantay ng Dangal.",
+                nav_news_apps: "📰 Balita sa app",
+                nav_news_music: "🎵 Balita sa musika",
                 news_link: "📰 Basaha ang panid sa pahibalo (pagbalhin sa GitHub, download, signature sa app)",
                 skip_player: "Ambak ngadto sa music player",
                 skip_software: "Ambak ngadto sa mga software download",
@@ -2784,6 +2796,8 @@
                 hero_subtitle: "Cantautor Indie A Cappella Totalmente Ciego e Ingeniero de Software — Portal Oficial",
                 hero_quote_sub: "— Construyendo una nueva familia junto a mi amada prometida y compañera de vida Serena, llevando canciones a cappella y accesibilidad al mundo.",
                 unification_title: "Bienvenido al sitio web del cantautor bajo el estandarte del Heredero de la Magna Carta y Bantay ng Dangal.",
+                nav_news_apps: "📰 Noticias de las apps",
+                nav_news_music: "🎵 Noticias de música",
                 news_link: "📰 Leer la página de avisos (paso a GitHub, descargas, firma de las apps)",
                 skip_player: "Saltar al reproductor de música",
                 skip_software: "Saltar a las descargas de software",
@@ -3151,7 +3165,16 @@
                 spLink: "https://open.spotify.com/artist/6pS4jqJo9ZW5aKZ2wunsQa",
                 amEmbed: "https://music.amazon.co.jp/embed/B0HH3V5D9Y/?id=B0HH3V5D9Y&marketplaceId=A1VC38T7YXB528&musicTerritory=JP",
                 amLink: "https://music.amazon.co.jp/search/Shinji+Sakiyama"
-            }
+            },
+            toyo_no_shinju_no_asawako_serena: {
+                title: "東洋の真珠のアサワコ・セレナ",
+                ytEmbed: "https://www.youtube.com/embed/videoseries?list=UUvRDAEFiy8wnjavvDv5pzHg",
+                ytLink: "https://music.youtube.com/search?q=Shinji%20Sakiyama%20%E6%9D%B1%E6%B4%8B%E3%81%AE%E7%9C%9F%E7%8F%A0%E3%81%AE%E3%82%A2%E3%82%B5%E3%83%AF%E3%82%B3%E3%83%BB%E3%82%BB%E3%83%AC%E3%83%8A",
+                spEmbed: "https://open.spotify.com/embed/album/56dSqOF3swP0bfElVqsUHM?utm_source=generator&theme=0",
+                spLink: "https://open.spotify.com/album/56dSqOF3swP0bfElVqsUHM",
+                amEmbed: "https://music.amazon.co.jp/embed/B0HH3V5D9Y/?id=B0HH3V5D9Y&marketplaceId=A1VC38T7YXB528&musicTerritory=JP",
+                amLink: "https://music.amazon.co.jp/search/Shinji%20Sakiyama%20%E6%9D%B1%E6%B4%8B%E3%81%AE%E7%9C%9F%E7%8F%A0%E3%81%AE%E3%82%A2%E3%82%B5%E3%83%AF%E3%82%B3%E3%83%BB%E3%82%BB%E3%83%AC%E3%83%8A"
+            },
         };
 
         let currentTrackKey = 'all';
@@ -3315,14 +3338,28 @@
                 return false;
             }
             // Check if a track with the same normalized title already exists; if so, upgrade its embed URLs!
+            // An exact title match wins. A partial match counts only when the titles are nearly the same
+            // length, so a new song whose title contains an older title (for example
+            // 『東洋の真珠のアサワコ・セレナ』 and 『東洋の真珠』) stays a song of its own.
             const normNew = normalizeSongTitle(trackObj.title);
+            let partialKey = null;
             for (const existingKey in TRACK_CATALOG) {
                 if (existingKey === 'all') continue;
                 const normEx = normalizeSongTitle(TRACK_CATALOG[existingKey].title);
-                if (normEx && normNew && (normEx === normNew || normEx.includes(normNew) || normNew.includes(normEx))) {
+                if (!normEx || !normNew) continue;
+                if (normEx === normNew) {
                     mergeTrackEmbeds(TRACK_CATALOG[existingKey], trackObj);
                     return false;
                 }
+                const shorter = Math.min(normEx.length, normNew.length);
+                const longer = Math.max(normEx.length, normNew.length);
+                if (!partialKey && shorter / longer >= 0.8 && (normEx.includes(normNew) || normNew.includes(normEx))) {
+                    partialKey = existingKey;
+                }
+            }
+            if (partialKey) {
+                mergeTrackEmbeds(TRACK_CATALOG[partialKey], trackObj);
+                return false;
             }
             TRACK_CATALOG[key] = trackObj;
             const selectEl = document.getElementById('track-select');
@@ -3584,6 +3621,11 @@
             markNewTabLinks(dict);
             const newsLink = document.getElementById('link-news-github');
             if (newsLink) newsLink.setAttribute('href', 'news/?lang=' + lang + (lang === 'ja' ? '' : '#' + lang));
+            const langHash = '?lang=' + lang + (lang === 'ja' ? '' : '#' + lang);
+            const navApps = document.getElementById('nav-news-apps');
+            if (navApps) navApps.setAttribute('href', 'news/' + langHash);
+            const navMusic = document.getElementById('nav-news-music');
+            if (navMusic) navMusic.setAttribute('href', 'music-news/' + langHash);
 
             // Show the Tribute to Nameless Warriors (Bantay ng Dangal) & Asawa ko Serena in Japanese (ja), Tagalog (tl), Cebuano (ceb), and English (en)
             const tributeSec = document.getElementById('tribute-warriors-serena');
