@@ -1561,6 +1561,7 @@
                 <p data-i18n="github_notice_body">
                     2026年12月から、Kapamilya Serena のソースコードと更新は <a href="https://github.com/kapamilya-shinji/serena" rel="noopener">GitHub（kapamilya-shinji/serena）</a> を中心に行います。新しいビルドや変更点は、まず GitHub で公開します。GitHub での配布の準備ができるまで、下のダウンロードリンクは今までどおりです。
                 </p>
+                <p><a href="news/" id="link-news-github" data-i18n="news_link">📰 お知らせのページを読む（GitHub への移行、ダウンロード、署名について）</a></p>
             </div>
 
             <!-- Software 1: Kapamilya Serena -->
@@ -1886,6 +1887,7 @@
                 hero_subtitle: "アカペラの歌を届ける全盲のインディーズシンガー・ソングライター（いわゆる歌うたい）＆ ソフトウェアエンジニア 公式ポータル",
                 hero_quote_sub: "― 最愛の婚約者（生涯の伴侶）セレナと共に新しい家族を築き、アカペラの歌とアクセシビリティの光を世界へ。",
                 unification_title: "マグナカルタの継承人と Bantay ng Dangal、その旗の下の歌うたいのウェブサイトへようこそ。",
+                news_link: "📰 お知らせのページを読む（GitHub への移行、ダウンロード、署名について）",
                 skip_player: "音楽プレイヤーへスキップ",
                 skip_software: "開発ソフトウェアへスキップ",
                 skip_contact: "お問い合わせへスキップ",
@@ -2109,6 +2111,7 @@
                 hero_subtitle: "Totally Blind A Cappella Indie Singer-Songwriter & Software Engineer — Official Global Portal",
                 hero_quote_sub: "— Building a new family with my beloved fiancée and life partner Serena, bringing a cappella songs and accessibility to the world.",
                 unification_title: "Welcome to the website of the singer-songwriter under the banner of the Heir of the Magna Carta and Bantay ng Dangal.",
+                news_link: "📰 Read the notice page (moving to GitHub, downloads, app signature)",
                 skip_player: "Skip to music player",
                 skip_software: "Skip to software downloads",
                 skip_contact: "Skip to contact form",
@@ -2332,6 +2335,7 @@
                 hero_subtitle: "Ganap na Bulag na A Cappella Indie Singer-Songwriter at Software Engineer — Opisyal na Portal",
                 hero_quote_sub: "— Magkasama naming binubuo ng aking mahal na kasintahan at mapapangasawang si Serena ang bagong pamilya. Mabuhay at ingat lagi!",
                 unification_title: "Maligayang pagdating sa website ng mang-aawit sa ilalim ng bandila ng Tagapagmana ng Magna Carta at Bantay ng Dangal.",
+                news_link: "📰 Basahin ang pahina ng paunawa (paglipat sa GitHub, download, signature ng app)",
                 skip_player: "Lumaktaw sa music player",
                 skip_software: "Lumaktaw sa mga software download",
                 skip_contact: "Lumaktaw sa contact form",
@@ -2555,6 +2559,7 @@
                 hero_subtitle: "Hingpit nga Buta nga A Cappella Indie Singer-Songwriter ug Software Engineer — Opisyal nga Tibuok-Kalibutang Portal",
                 hero_quote_sub: "— Uban sa akong pinanggang pangasaw-onon ug kapikas sa kinabuhi nga si Serena, gitukod namo ang among bag-ong pamilya ug gidala ang a cappella nga mga awit ug kahayag sa accessibility sa tibuok kalibutan.",
                 unification_title: "Maayong pag-abot sa website sa mag-aawit ubos sa bandila sa Manununod sa Magna Carta ug Bantay ng Dangal.",
+                news_link: "📰 Basaha ang panid sa pahibalo (pagbalhin sa GitHub, download, signature sa app)",
                 skip_player: "Ambak ngadto sa music player",
                 skip_software: "Ambak ngadto sa mga software download",
                 skip_contact: "Ambak ngadto sa contact form",
@@ -2779,6 +2784,7 @@
                 hero_subtitle: "Cantautor Indie A Cappella Totalmente Ciego e Ingeniero de Software — Portal Oficial",
                 hero_quote_sub: "— Construyendo una nueva familia junto a mi amada prometida y compañera de vida Serena, llevando canciones a cappella y accesibilidad al mundo.",
                 unification_title: "Bienvenido al sitio web del cantautor bajo el estandarte del Heredero de la Magna Carta y Bantay ng Dangal.",
+                news_link: "📰 Leer la página de avisos (paso a GitHub, descargas, firma de las apps)",
                 skip_player: "Saltar al reproductor de música",
                 skip_software: "Saltar a las descargas de software",
                 skip_contact: "Saltar al formulario de contacto",
@@ -3576,6 +3582,8 @@
             const metaDesc = document.querySelector('meta[name="description"]');
             if (metaDesc && dict.meta_desc) metaDesc.setAttribute('content', dict.meta_desc);
             markNewTabLinks(dict);
+            const newsLink = document.getElementById('link-news-github');
+            if (newsLink) newsLink.setAttribute('href', 'news/?lang=' + lang + (lang === 'ja' ? '' : '#' + lang));
 
             // Show the Tribute to Nameless Warriors (Bantay ng Dangal) & Asawa ko Serena in Japanese (ja), Tagalog (tl), Cebuano (ceb), and English (en)
             const tributeSec = document.getElementById('tribute-warriors-serena');

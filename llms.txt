@@ -27,6 +27,7 @@
   3. Software: descriptions and downloads of the Kapamilya Serena apps for Android and Windows.
   4. Notice: since December 2026, Kapamilya Serena is developed mainly on GitHub (https://github.com/kapamilya-shinji/serena).
   5. Contact form: writes an email to Shinji Sakiyama in the visitor's own mail app. No CAPTCHA.
+- **Notice page**: https://kapamilya-shinji.github.io/news/ (December 20, 2026, in all five languages): development is GitHub-first, app repositories are moving from GitLab to GitHub, download links will switch to GitHub release pages, and the app signature stays the same, so no uninstall is needed.
 - **Accessibility**: Built to WCAG 2.2 Level AAA, with three contrast themes (dark blue, pure black, white), text size up to 200%, wider spacing, skip links and full keyboard and screen reader support. WCAG 3.0 is still a W3C Working Draft, so its final conformance levels do not exist yet; the site follows the current draft's outcomes as a goal.
 - **Current version numbers**: See https://kapamilya-shinji.github.io/latest.json. Version numbers written below may be older.
 
