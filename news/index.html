@@ -39,7 +39,9 @@
     h1 { font-size: 2rem; margin-bottom: 16px; }
     nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
     nav a { display: inline-flex; align-items: center; min-height: 48px; min-width: 48px; padding: 8px 16px; border: 2px solid var(--cyan); border-radius: 10px; background: var(--surface); color: var(--text); }
-    article { background: var(--surface); border: 2px solid var(--border); border-radius: 16px; padding: 28px 24px; margin-bottom: 32px; scroll-margin-top: 24px; }
+    section { background: var(--surface); border: 2px solid var(--border); border-radius: 16px; padding: 28px 24px; margin-bottom: 32px; scroll-margin-top: 24px; }
+    article { border-top: 2px solid var(--border); padding-top: 16px; margin-top: 16px; }
+    h3 { font-size: 1.3rem; color: var(--gold); margin-bottom: 6px; }
     h2 { font-size: 1.6rem; color: var(--cyan); margin-bottom: 8px; }
     .date { color: var(--text2); margin-bottom: 16px; }
     p, li { max-width: 78ch; margin-bottom: 1em; }
@@ -55,7 +57,6 @@
   <a class="skip-link" href="#main-content">メインコンテンツへスキップ / Skip to main content</a>
   <header>
     <h1>アプリのお知らせ <span lang="en">/ App news</span></h1>
-    <p>音楽のお知らせは <a href="../music-news/">音楽のお知らせ <span lang="en">/ Music news</span></a> のページにあります。</p>
     <nav aria-label="言語を選ぶ / Choose a language">
       <ul>
           <li><a href="#ja" lang="ja" hreflang="ja">日本語</a></li>
@@ -67,96 +68,236 @@
     </nav>
   </header>
   <main id="main-content" tabindex="-1">
-    <article id="ja" lang="ja" aria-labelledby="h-ja">
-      <h2 id="h-ja">お知らせ：開発とダウンロードは GitHub が中心になります</h2>
-      <p class="date"><time datetime="2026-12-20">2026年12月20日</time></p>
-      <p>Kapamilya Serena をはじめとするアプリの開発と更新は、これから GitHub を中心に行います。</p>
-      <ul class="points">
-        <li>アプリのリポジトリは、すべて GitLab から GitHub に移します。今すぐ見られるのは次のリポジトリです。
-          <ul class="repos">
+    <section id="ja" lang="ja" aria-labelledby="h-ja">
+      <h2 id="h-ja">アプリのお知らせ</h2>
+      <p>音楽のお知らせは、別の「音楽のお知らせ」のページにあります。 <a href="../music-news/?lang=ja#ja">音楽のお知らせ</a></p>
+      <article id="phone-sounds-calls-ja" aria-labelledby="h3-phone-sounds-calls-ja">
+        <h3 id="h3-phone-sounds-calls-ja">電話アプリとセレナのテスト版に、新しい通話機能と音が入りました</h3>
+        <p class="date"><time datetime="2026-12-20">2026年12月20日</time></p>
+        <p>Kapamilya Serena Phone と Kapamilya Serena 本体のテスト版に、次の変更が入りました。</p>
+        <ul class="points">
+          <li>テスト通話：いつでもかけられる練習用の相手です。呼び出し音と受話器を取る音のあと案内が流れ、話した声が1秒遅れて返ってきます。インターネットがなくても使えます。</li>
+          <li>インターネット通話：相手の呼び出し番号を入れて、アプリ同士で音声通話やビデオ通話ができる仕組みを入れました。アプリを開いているあいだ着信します。使えるようになるには、こちら側の準備（Firebase の設定）が必要で、準備ができたらお知らせします。</li>
+          <li>電話らしい音：着信のときは昔ながらの電話のベルが鳴ります（マナーモードでは振動だけ、サイレントでは鳴りません）。かけたときの呼び出し音と、出たときと切ったときの受話器の音も入りました。ふつうの電話の着信にもこのベルが鳴ります。</li>
+          <li>Kapamilya Serena 本体：フリック、ダブルタップ、起動、終了、画面の端に来たときの音を、本物の剣（カリス）らしい音に作り直しました。スクロールと戻るの音は今までどおりです。</li>
+        </ul>
+        <p>いまはテスト版にだけ入っています。テスト版は仮の鍵で署名しているので、入れるときは今のアプリをいったんアンインストールしてください。正式版は、準備ができしだいここでお知らせします。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
+      <article id="site-update-ja" aria-labelledby="h3-site-update-ja">
+        <h3 id="h3-site-update-ja">ホームページを見やすく、わかりやすくしました</h3>
+        <p class="date"><time datetime="2026-12-20">2026年12月20日</time></p>
+        <p>ホームページ（このサイト）を次のように直しました。</p>
+        <ul class="points">
+          <li>白の背景のテーマで、読みにくかった文字の色を7か所直しました。</li>
+          <li>言語を切り替えても日本語のまま残っていた文言と読み上げのラベルを、5つの言語に訳しました。</li>
+          <li>新しいタブで開くリンクに、そのことがわかる印と読み上げを付けました。</li>
+          <li>アクセシビリティの表記を「WCAG 2.2 AAA（WCAG 3.0 草案の内容を含む）」に改めました。WCAG 3.0 はまだ正式な規格ではないためです。</li>
+          <li>アプリのお知らせと音楽のお知らせを、別々のページにしました。</li>
+        </ul>
+      </article>
+      <article id="github-ja" aria-labelledby="h3-github-ja">
+        <h3 id="h3-github-ja">開発とダウンロードは GitHub が中心になります</h3>
+        <p class="date"><time datetime="2026-12-20">2026年12月20日</time></p>
+        <p>Kapamilya Serena をはじめとするアプリの開発と更新は、これから GitHub を中心に行います。</p>
+        <ul class="points">
+          <li>アプリのリポジトリは、すべて GitLab から GitHub に移します。</li>
+          <li>ホームページのダウンロードリンクは、GitHub のリリースページに順に切り替えます。切り替えが済むまでは、今までどおり GitLab から入手できます。</li>
+          <li>アプリの署名は今までと同じです。いま入っている Kapamilya Serena をアンインストールする必要はありません。新しい正式版は、そのまま上書きして更新できます。</li>
+        </ul>
+        <p>GitLab のページは、しばらくのあいだ写しとして残します。</p>
+        <ul class="repos">
           <li><a href="https://github.com/kapamilya-shinji/serena" target="_blank" rel="noopener noreferrer">Kapamilya Serena（Android 版：Serena、Mail、Recorder、Phone、Shield）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-serena-windows" target="_blank" rel="noopener noreferrer">Kapamilya Serena for Windows<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-voice" target="_blank" rel="noopener noreferrer">Kapamilya Voice for NVDA<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></li>
-          </ul>
-        </li>
-        <li>ホームページのダウンロードリンクは、GitHub のリリースページに順に切り替えます。切り替えが済むまでは、今までどおり GitLab から入手できます。</li>
-        <li>アプリの署名は今までと同じです。いま入っている Kapamilya Serena をアンインストールする必要はありません。新しい版は、そのまま上書きして更新できます。</li>
-      </ul>
-      <p>GitLab のページは、しばらくのあいだ写しとして残します。</p>
+        </ul>
+      </article>
       <p><a href="../?lang=ja">ホームページに戻る</a></p>
-    </article>
-    <article id="en" lang="en" aria-labelledby="h-en">
-      <h2 id="h-en">Notice: development and downloads are moving to GitHub</h2>
-      <p class="date"><time datetime="2026-12-20">December 20, 2026</time></p>
-      <p>From now on, Kapamilya Serena and the other apps are developed and updated mainly on GitHub.</p>
-      <ul class="points">
-        <li>All app repositories are moving from GitLab to GitHub. These repositories are on GitHub now:
-          <ul class="repos">
+    </section>
+    <section id="en" lang="en" aria-labelledby="h-en">
+      <h2 id="h-en">App news</h2>
+      <p>Music news is on the separate Music news page. <a href="../music-news/?lang=en#en">Music news</a></p>
+      <article id="phone-sounds-calls-en" aria-labelledby="h3-phone-sounds-calls-en">
+        <h3 id="h3-phone-sounds-calls-en">New calling features and sounds in the test builds of the phone app and Serena</h3>
+        <p class="date"><time datetime="2026-12-20">December 20, 2026</time></p>
+        <p>These changes are in the test builds of Kapamilya Serena Phone and Kapamilya Serena.</p>
+        <ul class="points">
+          <li>Test call: a practice line you can call any time. After the ringback and the sound of the handset being picked up, a short greeting plays, then your voice comes back after one second. It works without internet.</li>
+          <li>Internet calls: you can now make voice and video calls between the apps by entering the other person&#x27;s call number. Calls ring while the app is open. They start working once the Firebase setup on our side is done; we will post here when it is ready.</li>
+          <li>Telephone sounds: incoming calls ring with a classic telephone bell (only vibration in vibrate mode, nothing in silent mode). There is also a ringback tone when you call, and the sound of the handset when a call is answered and when it ends. Regular phone calls ring with this bell too.</li>
+          <li>Kapamilya Serena: the sounds for flick, double-tap, start, shut down and reaching the edge of the screen were remade to sound like a real kalis sword. Scroll and back keep their old sounds.</li>
+        </ul>
+        <p>For now these are only in the test builds. Test builds are signed with a temporary key, so uninstall your current app before installing one. We will post here when the regular release is ready.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
+      <article id="site-update-en" aria-labelledby="h3-site-update-en">
+        <h3 id="h3-site-update-en">The home page is easier to read and use</h3>
+        <p class="date"><time datetime="2026-12-20">December 20, 2026</time></p>
+        <p>We made these changes to the home page (this site).</p>
+        <ul class="points">
+          <li>Fixed seven hard-to-read text colours in the white background theme.</li>
+          <li>Translated the texts and screen reader labels that stayed in Japanese after switching language into all five languages.</li>
+          <li>Links that open a new tab now say so, on screen and to screen readers.</li>
+          <li>The accessibility wording now reads “WCAG 2.2 AAA, including WCAG 3.0 draft content”, because WCAG 3.0 is not a finished standard yet.</li>
+          <li>App news and music news now have separate pages.</li>
+        </ul>
+      </article>
+      <article id="github-en" aria-labelledby="h3-github-en">
+        <h3 id="h3-github-en">Development and downloads are moving to GitHub</h3>
+        <p class="date"><time datetime="2026-12-20">December 20, 2026</time></p>
+        <p>From now on, Kapamilya Serena and the other apps are developed and updated mainly on GitHub.</p>
+        <ul class="points">
+          <li>All app repositories are moving from GitLab to GitHub.</li>
+          <li>The download links on the home page will switch to the GitHub release pages one by one. Until they do, you can keep downloading from GitLab as before.</li>
+          <li>The apps keep the same signature. You do not need to uninstall Kapamilya Serena: new regular versions install over the one you have.</li>
+        </ul>
+        <p>The GitLab pages stay online as a copy for a while.</p>
+        <ul class="repos">
           <li><a href="https://github.com/kapamilya-shinji/serena" target="_blank" rel="noopener noreferrer">Kapamilya Serena (Android: Serena, Mail, Recorder, Phone, Shield)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-serena-windows" target="_blank" rel="noopener noreferrer">Kapamilya Serena for Windows<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-voice" target="_blank" rel="noopener noreferrer">Kapamilya Voice for NVDA<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></li>
-          </ul>
-        </li>
-        <li>The download links on the home page will switch to the GitHub release pages one by one. Until they do, you can keep downloading from GitLab as before.</li>
-        <li>The apps keep the same signature. You do not need to uninstall Kapamilya Serena: new versions install over the one you have.</li>
-      </ul>
-      <p>The GitLab pages stay online as a copy for a while.</p>
+        </ul>
+      </article>
       <p><a href="../?lang=en">Back to the home page</a></p>
-    </article>
-    <article id="tl" lang="tl" aria-labelledby="h-tl">
-      <h2 id="h-tl">Paunawa: Sa GitHub na ang pangunahing development at download</h2>
-      <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
-      <p>Mula ngayon, sa GitHub na pangunahing dine-develop at ina-update ang Kapamilya Serena at ang iba pang app.</p>
-      <ul class="points">
-        <li>Ililipat mula GitLab papuntang GitHub ang lahat ng repository ng mga app. Nasa GitHub na ngayon ang mga repository na ito:
-          <ul class="repos">
+    </section>
+    <section id="tl" lang="tl" aria-labelledby="h-tl">
+      <h2 id="h-tl">Balita sa app (Tagalog)</h2>
+      <p>Nasa hiwalay na pahinang Balita sa musika ang mga balita tungkol sa musika. <a href="../music-news/?lang=tl#tl">Balita sa musika</a></p>
+      <article id="phone-sounds-calls-tl" aria-labelledby="h3-phone-sounds-calls-tl">
+        <h3 id="h3-phone-sounds-calls-tl">Bagong tawag at mga tunog sa test build ng phone app at ng Serena</h3>
+        <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
+        <p>Nasa test build ng Kapamilya Serena Phone at Kapamilya Serena ang mga pagbabagong ito.</p>
+        <ul class="points">
+          <li>Test call: isang linya para sa pagsasanay na matatawagan mo kahit kailan. Pagkatapos ng ringback at ng tunog ng pag-angat ng handset, may maikling pagbati, at babalik ang boses mo pagkalipas ng isang segundo. Gumagana ito kahit walang internet.</li>
+          <li>Internet na tawag: makakatawag ka na sa voice at video sa pagitan ng mga app gamit ang call number ng kausap. Tumutunog ang tawag habang bukas ang app. Gagana ito kapag tapos na ang Firebase setup sa aming panig; ipapaalam namin dito.</li>
+          <li>Tunog ng telepono: tumutunog ang papasok na tawag sa klasikong kampana ng telepono (vibrate lang sa vibrate mode, walang tunog sa silent mode). May ringback din kapag tumatawag ka, at tunog ng handset kapag sinagot at ibinaba ang tawag. Ganito na rin tumunog ang karaniwang tawag sa telepono.</li>
+          <li>Kapamilya Serena: ginawang muli ang mga tunog ng flick, double-tap, pagbukas, pagsara at pag-abot sa gilid ng screen para tumunog na parang totoong kalis. Pareho pa rin ang tunog ng scroll at back.</li>
+        </ul>
+        <p>Sa ngayon, nasa test build lang ang mga ito. Pansamantalang susi ang pumirma sa test build, kaya i-uninstall muna ang kasalukuyang app bago ito i-install. Ipapaalam namin dito kapag handa na ang regular na release.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
+      <article id="site-update-tl" aria-labelledby="h3-site-update-tl">
+        <h3 id="h3-site-update-tl">Mas madaling basahin at gamitin ang home page</h3>
+        <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
+        <p>Ginawa namin ang mga pagbabagong ito sa home page (ang site na ito).</p>
+        <ul class="points">
+          <li>Inayos ang pitong kulay ng teksto na mahirap basahin sa puting background.</li>
+          <li>Isinalin sa limang wika ang mga teksto at label ng screen reader na naiiwang Japanese kahit nagpalit ng wika.</li>
+          <li>Sinasabi na ng mga link na nagbubukas sa bagong tab na ganoon sila, sa screen at sa screen reader.</li>
+          <li>Ang paglalarawan sa accessibility ay “WCAG 2.2 AAA, kasama ang nilalaman ng draft ng WCAG 3.0”, dahil hindi pa tapos na pamantayan ang WCAG 3.0.</li>
+          <li>Hiwalay na ang pahina ng balita sa app at balita sa musika.</li>
+        </ul>
+      </article>
+      <article id="github-tl" aria-labelledby="h3-github-tl">
+        <h3 id="h3-github-tl">Sa GitHub na ang pangunahing development at download</h3>
+        <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
+        <p>Mula ngayon, sa GitHub na pangunahing dine-develop at ina-update ang Kapamilya Serena at ang iba pang app.</p>
+        <ul class="points">
+          <li>Ililipat mula GitLab papuntang GitHub ang lahat ng repository ng mga app.</li>
+          <li>Isa-isang ililipat sa mga release page ng GitHub ang mga download link sa home page. Habang hindi pa, puwede ka pa ring mag-download sa GitLab gaya ng dati.</li>
+          <li>Pareho pa rin ang signature ng mga app. Hindi mo kailangang i-uninstall ang Kapamilya Serena: maa-update ito nang diretso sa bagong regular na bersyon.</li>
+        </ul>
+        <p>Mananatili muna ang mga pahina sa GitLab bilang kopya.</p>
+        <ul class="repos">
           <li><a href="https://github.com/kapamilya-shinji/serena" target="_blank" rel="noopener noreferrer">Kapamilya Serena (Android: Serena, Mail, Recorder, Phone, Shield)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-serena-windows" target="_blank" rel="noopener noreferrer">Kapamilya Serena para sa Windows<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-voice" target="_blank" rel="noopener noreferrer">Kapamilya Voice para sa NVDA<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></li>
-          </ul>
-        </li>
-        <li>Isa-isang ililipat sa mga release page ng GitHub ang mga download link sa home page. Habang hindi pa, puwede ka pa ring mag-download sa GitLab gaya ng dati.</li>
-        <li>Pareho pa rin ang signature ng mga app. Hindi mo kailangang i-uninstall ang Kapamilya Serena: maa-update ito nang diretso sa bagong bersyon.</li>
-      </ul>
-      <p>Mananatili muna ang mga pahina sa GitLab bilang kopya.</p>
+        </ul>
+      </article>
       <p><a href="../?lang=tl">Bumalik sa home page</a></p>
-    </article>
-    <article id="ceb" lang="ceb" aria-labelledby="h-ceb">
-      <h2 id="h-ceb">Pahibalo: Sa GitHub na ang panguna nga development ug download</h2>
-      <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
-      <p>Sugod karon, sa GitHub na panguna nga himoon ug i-update ang Kapamilya Serena ug ang ubang mga app.</p>
-      <ul class="points">
-        <li>Ibalhin gikan sa GitLab ngadto sa GitHub ang tanang repository sa mga app. Anaa na sa GitHub karon kining mga repository:
-          <ul class="repos">
+    </section>
+    <section id="ceb" lang="ceb" aria-labelledby="h-ceb">
+      <h2 id="h-ceb">Balita sa app (Cebuano)</h2>
+      <p>Ang mga balita bahin sa musika anaa sa laing panid nga Balita sa musika. <a href="../music-news/?lang=ceb#ceb">Balita sa musika</a></p>
+      <article id="phone-sounds-calls-ceb" aria-labelledby="h3-phone-sounds-calls-ceb">
+        <h3 id="h3-phone-sounds-calls-ceb">Bag-ong tawag ug mga tingog sa test build sa phone app ug sa Serena</h3>
+        <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
+        <p>Anaa sa test build sa Kapamilya Serena Phone ug Kapamilya Serena kining mga kausaban.</p>
+        <ul class="points">
+          <li>Test call: usa ka linya para sa pagpraktis nga matawagan nimo bisan kanus-a. Human sa ringback ug sa tingog sa pag-alsa sa handset, adunay mubo nga pag-abiabi, ug mobalik ang imong tingog human sa usa ka segundo. Molihok kini bisan walay internet.</li>
+          <li>Internet nga tawag: makatawag ka na sa voice ug video tali sa mga app gamit ang call number sa imong kauban. Motingog ang tawag samtang abli ang app. Molihok kini kung mahuman na ang Firebase setup sa among bahin; ipahibalo namo dinhi.</li>
+          <li>Tingog sa telepono: motingog ang moabot nga tawag sa klasiko nga kampana sa telepono (vibrate lang sa vibrate mode, walay tingog sa silent mode). Adunay ringback usab kung motawag ka, ug tingog sa handset kung tubagon ug ibutang ang tawag. Ingon niini na usab motingog ang naandan nga tawag sa telepono.</li>
+          <li>Kapamilya Serena: gihimo pag-usab ang mga tingog sa flick, double-tap, pag-abli, pagsira ug pag-abot sa kilid sa screen aron motingog sama sa tinuod nga kalis. Pareho gihapon ang tingog sa scroll ug back.</li>
+        </ul>
+        <p>Sa pagkakaron, anaa lang kini sa test build. Temporaryo nga yawe ang nagpirma sa test build, busa i-uninstall una ang imong app sa dili pa kini i-install. Ipahibalo namo dinhi kung andam na ang regular nga release.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (maablihan sa bag-ong tab)</span></a></p>
+      </article>
+      <article id="site-update-ceb" aria-labelledby="h3-site-update-ceb">
+        <h3 id="h3-site-update-ceb">Mas sayon basahon ug gamiton ang home page</h3>
+        <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
+        <p>Gihimo namo kining mga kausaban sa home page (kining site).</p>
+        <ul class="points">
+          <li>Giayo ang pito ka kolor sa teksto nga lisod basahon sa puti nga background.</li>
+          <li>Gihubad sa lima ka pinulongan ang mga teksto ug label sa screen reader nga nagpabilin nga Japanese bisan human mag-ilis og pinulongan.</li>
+          <li>Ang mga link nga maablihan sa bag-ong tab nagsulti na niini, sa screen ug sa screen reader.</li>
+          <li>Ang paghulagway sa accessibility kay “WCAG 2.2 AAA, lakip ang sulod sa draft sa WCAG 3.0”, kay wala pa mahuman nga sumbanan ang WCAG 3.0.</li>
+          <li>Lahi na ang panid sa balita sa app ug balita sa musika.</li>
+        </ul>
+      </article>
+      <article id="github-ceb" aria-labelledby="h3-github-ceb">
+        <h3 id="h3-github-ceb">Sa GitHub na ang panguna nga development ug download</h3>
+        <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
+        <p>Sugod karon, sa GitHub na panguna nga himoon ug i-update ang Kapamilya Serena ug ang ubang mga app.</p>
+        <ul class="points">
+          <li>Ibalhin gikan sa GitLab ngadto sa GitHub ang tanang repository sa mga app.</li>
+          <li>Usa-usa nga ibalhin ngadto sa mga release page sa GitHub ang mga download link sa home page. Samtang wala pa, maka-download ka gihapon sa GitLab sama sa una.</li>
+          <li>Pareho gihapon ang signature sa mga app. Dili nimo kinahanglan i-uninstall ang Kapamilya Serena: ma-update kini direkta ngadto sa bag-ong regular nga bersyon.</li>
+        </ul>
+        <p>Magpabilin una ang mga panid sa GitLab isip kopya.</p>
+        <ul class="repos">
           <li><a href="https://github.com/kapamilya-shinji/serena" target="_blank" rel="noopener noreferrer">Kapamilya Serena (Android: Serena, Mail, Recorder, Phone, Shield)<span aria-hidden="true"> ↗</span><span class="sr-only"> (maablihan sa bag-ong tab)</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-serena-windows" target="_blank" rel="noopener noreferrer">Kapamilya Serena para sa Windows<span aria-hidden="true"> ↗</span><span class="sr-only"> (maablihan sa bag-ong tab)</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-voice" target="_blank" rel="noopener noreferrer">Kapamilya Voice para sa NVDA<span aria-hidden="true"> ↗</span><span class="sr-only"> (maablihan sa bag-ong tab)</span></a></li>
-          </ul>
-        </li>
-        <li>Usa-usa nga ibalhin ngadto sa mga release page sa GitHub ang mga download link sa home page. Samtang wala pa, maka-download ka gihapon sa GitLab sama sa una.</li>
-        <li>Pareho gihapon ang signature sa mga app. Dili nimo kinahanglan i-uninstall ang Kapamilya Serena: ma-update kini direkta ngadto sa bag-ong bersyon.</li>
-      </ul>
-      <p>Magpabilin una ang mga panid sa GitLab isip kopya.</p>
+        </ul>
+      </article>
       <p><a href="../?lang=ceb">Balik sa home page</a></p>
-    </article>
-    <article id="es" lang="es" aria-labelledby="h-es">
-      <h2 id="h-es">Aviso: el desarrollo y las descargas pasan a GitHub</h2>
-      <p class="date"><time datetime="2026-12-20">20 de diciembre de 2026</time></p>
-      <p>A partir de ahora, Kapamilya Serena y las demás aplicaciones se desarrollan y actualizan principalmente en GitHub.</p>
-      <ul class="points">
-        <li>Todos los repositorios de las aplicaciones pasan de GitLab a GitHub. Estos repositorios ya están en GitHub:
-          <ul class="repos">
+    </section>
+    <section id="es" lang="es" aria-labelledby="h-es">
+      <h2 id="h-es">Noticias de las apps</h2>
+      <p>Las noticias de música están en la página aparte Noticias de música. <a href="../music-news/?lang=es#es">Noticias de música</a></p>
+      <article id="phone-sounds-calls-es" aria-labelledby="h3-phone-sounds-calls-es">
+        <h3 id="h3-phone-sounds-calls-es">Nuevas llamadas y sonidos en las versiones de prueba de la app de teléfono y de Serena</h3>
+        <p class="date"><time datetime="2026-12-20">20 de diciembre de 2026</time></p>
+        <p>Estos cambios están en las versiones de prueba de Kapamilya Serena Phone y Kapamilya Serena.</p>
+        <ul class="points">
+          <li>Llamada de prueba: una línea de práctica a la que puede llamar cuando quiera. Tras el tono de llamada y el sonido de descolgar, suena un breve saludo y luego su voz vuelve después de un segundo. Funciona sin internet.</li>
+          <li>Llamadas por internet: ya puede hacer llamadas de voz y videollamadas entre las apps escribiendo el número de llamada de la otra persona. Las llamadas suenan mientras la app está abierta. Empezarán a funcionar cuando terminemos la configuración de Firebase; lo avisaremos aquí.</li>
+          <li>Sonidos de teléfono: las llamadas entrantes suenan con un timbre de teléfono clásico (solo vibración en modo vibración y nada en modo silencio). También hay tono de llamada al llamar y el sonido del auricular al contestar y al colgar. Las llamadas telefónicas normales también suenan con este timbre.</li>
+          <li>Kapamilya Serena: los sonidos de deslizar, doble toque, inicio, cierre y llegar al borde de la pantalla se rehicieron para sonar como una espada kalis de verdad. Desplazar y volver mantienen sus sonidos.</li>
+        </ul>
+        <p>Por ahora solo están en las versiones de prueba. Las versiones de prueba están firmadas con una clave temporal, así que desinstale su app actual antes de instalar una. Avisaremos aquí cuando la versión normal esté lista.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
+      <article id="site-update-es" aria-labelledby="h3-site-update-es">
+        <h3 id="h3-site-update-es">La página principal es más fácil de leer y de usar</h3>
+        <p class="date"><time datetime="2026-12-20">20 de diciembre de 2026</time></p>
+        <p>Hicimos estos cambios en la página principal (este sitio).</p>
+        <ul class="points">
+          <li>Corregimos siete colores de texto difíciles de leer en el tema de fondo blanco.</li>
+          <li>Tradujimos a los cinco idiomas los textos y etiquetas para lectores de pantalla que seguían en japonés al cambiar de idioma.</li>
+          <li>Los enlaces que se abren en una pestaña nueva ahora lo indican, en pantalla y para lectores de pantalla.</li>
+          <li>La descripción de accesibilidad ahora dice “WCAG 2.2 AAA, con contenido del borrador de WCAG 3.0”, porque WCAG 3.0 aún no es una norma terminada.</li>
+          <li>Las noticias de las apps y las de música tienen ahora páginas separadas.</li>
+        </ul>
+      </article>
+      <article id="github-es" aria-labelledby="h3-github-es">
+        <h3 id="h3-github-es">El desarrollo y las descargas pasan a GitHub</h3>
+        <p class="date"><time datetime="2026-12-20">20 de diciembre de 2026</time></p>
+        <p>A partir de ahora, Kapamilya Serena y las demás aplicaciones se desarrollan y actualizan principalmente en GitHub.</p>
+        <ul class="points">
+          <li>Todos los repositorios de las aplicaciones pasan de GitLab a GitHub.</li>
+          <li>Los enlaces de descarga de la página principal pasarán uno a uno a las páginas de versiones de GitHub. Mientras tanto, puede seguir descargando desde GitLab como siempre.</li>
+          <li>Las aplicaciones mantienen la misma firma. No hace falta desinstalar Kapamilya Serena: las nuevas versiones normales se instalan encima de la que ya tiene.</li>
+        </ul>
+        <p>Las páginas de GitLab seguirán un tiempo como copia.</p>
+        <ul class="repos">
           <li><a href="https://github.com/kapamilya-shinji/serena" target="_blank" rel="noopener noreferrer">Kapamilya Serena (Android: Serena, Mail, Recorder, Phone, Shield)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-serena-windows" target="_blank" rel="noopener noreferrer">Kapamilya Serena para Windows<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></li>
           <li><a href="https://github.com/kapamilya-shinji/kapamilya-voice" target="_blank" rel="noopener noreferrer">Kapamilya Voice para NVDA<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></li>
-          </ul>
-        </li>
-        <li>Los enlaces de descarga de la página principal pasarán uno a uno a las páginas de versiones de GitHub. Mientras tanto, puede seguir descargando desde GitLab como siempre.</li>
-        <li>Las aplicaciones mantienen la misma firma. No hace falta desinstalar Kapamilya Serena: las nuevas versiones se instalan encima de la que ya tiene.</li>
-      </ul>
-      <p>Las páginas de GitLab seguirán un tiempo como copia.</p>
+        </ul>
+      </article>
       <p><a href="../?lang=es">Volver a la página principal</a></p>
-    </article>
+    </section>
   </main>
   <footer>
     <p><a href="../">Shinji Sakiyama Official Website</a> · <a href="../music-news/">音楽のお知らせ <span lang="en">/ Music news</span></a></p>
