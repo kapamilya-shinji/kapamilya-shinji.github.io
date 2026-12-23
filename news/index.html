@@ -71,6 +71,21 @@
     <section id="ja" lang="ja" aria-labelledby="h-ja">
       <h2 id="h-ja">アプリのお知らせ</h2>
       <p>音楽のお知らせは、別の「音楽のお知らせ」のページにあります。 <a href="../music-news/?lang=ja#ja">音楽のお知らせ</a></p>
+      <article id="v5147-ja" aria-labelledby="h3-v5147-ja">
+        <h3 id="h3-v5147-ja">セレナのテスト版：声のモードで落ちる不具合の修正、新しい声 chibi-tts、パスワード欄の読み方（5.14.3〜5.14.7）</h3>
+        <p class="date"><time datetime="2026-12-23">2026年12月23日</time></p>
+        <ul class="points">
+          <li>声のモードを変えると落ちて、再起動しても直らなかった不具合を直しました。声の部品が失敗してもアプリは落ちず、Google の声に戻って読み続けます。起動したときも、前に落ちた声は使わずに Google の声に戻します。</li>
+          <li>Kokoro：名前に Kokoro と付いたモードが、実際には Kokoro を使っていませんでした。今は本当に Kokoro で読み、モードを選んだときに約330MBのダウンロードを始めます。</li>
+          <li>Meta MMS：セレナが使う配布元には日本語の声がないので、日本語は MMS に回さないようにしました。タガログ語は MMS には男性の声しかないため、Google の女性の声で読みます。</li>
+          <li>Piper：Piper には日本語、タガログ語、セブアノ語の声がないことを、モードの名前に正直に書きました。選んだときに英語の声のダウンロードを始めます。</li>
+          <li>新しい声 chibi-tts：日本語だけの、とても小さな声のモードを足しました（声は mio）。初めて選んだときに約10MBをダウンロードします。日本語以外はいつもの声で読みます。</li>
+          <li>パスワード欄と PIN 欄：「セキュリティ保護されたフィールド」と読み、中身は黒丸の数だけを伝えます。1文字打つたびに、金庫の暗証番号を押すような音が鳴ります。画面のキーボードのキーは、今までどおり指の下で読みます。</li>
+          <li>テスト版のページが空になることがあったのを直しました。</li>
+        </ul>
+        <p>まだ実際のスマートフォンでは確かめていません。うまく動かないところがあれば教えてください。5.14.1 以降のテスト版からは、上書きで入ります。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
       <article id="v5142-ja" aria-labelledby="h3-v5142-ja">
         <h3 id="h3-v5142-ja">セレナのテスト版：字幕の読み方、進み具合の音と振動、声の選び方が変わりました（5.14.2）</h3>
         <p class="date"><time datetime="2026-12-23">2026年12月23日</time></p>
@@ -187,6 +202,21 @@
     <section id="en" lang="en" aria-labelledby="h-en">
       <h2 id="h-en">App news</h2>
       <p>Music news is on the separate Music news page. <a href="../music-news/?lang=en#en">Music news</a></p>
+      <article id="v5147-en" aria-labelledby="h3-v5147-en">
+        <h3 id="h3-v5147-en">Serena test build: voice-mode crash fixed, new voice chibi-tts, and password fields (5.14.3 to 5.14.7)</h3>
+        <p class="date"><time datetime="2026-12-23">December 23, 2026</time></p>
+        <ul class="points">
+          <li>Fixed the crash when changing the voice mode, which kept happening even after a restart. If a voice engine fails, Serena no longer closes: it switches back to Google&#x27;s voice and keeps reading. At start-up, a voice that crashed before is not used again; Serena goes back to Google&#x27;s voice.</li>
+          <li>Kokoro: the modes named Kokoro were not actually using Kokoro. They now really read with Kokoro, and choosing the mode starts the download of about 330 MB.</li>
+          <li>Meta MMS: the source Serena uses has no Japanese voice, so Japanese is no longer sent to MMS. MMS has only a male Tagalog voice, so Tagalog is read with Google&#x27;s female voice.</li>
+          <li>Piper: the mode name now says honestly that Piper has no Japanese, Tagalog or Cebuano voice. Choosing it starts the download of the English voice.</li>
+          <li>New voice chibi-tts: a very small, Japanese-only voice mode (the voice is mio). The first time you choose it, about 10 MB is downloaded. Other languages are read with the usual voice.</li>
+          <li>Password and PIN fields: Serena says &quot;Secure field&quot; and gives only the number of bullets, never the contents. Each typed character plays a sound like pressing the keypad of a safe. Keys on the on-screen keyboard are still read under your finger.</li>
+          <li>Fixed the test build page sometimes being left empty.</li>
+        </ul>
+        <p>This has not been tried on a real phone yet. Please tell us if something does not work. From the 5.14.1 test build on, it installs over the top.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
       <article id="v5142-en" aria-labelledby="h3-v5142-en">
         <h3 id="h3-v5142-en">Serena test build: captions, progress sounds and vibration, and voice choice (5.14.2)</h3>
         <p class="date"><time datetime="2026-12-23">December 23, 2026</time></p>
@@ -303,6 +333,21 @@
     <section id="tl" lang="tl" aria-labelledby="h-tl">
       <h2 id="h-tl">Balita sa app (Tagalog)</h2>
       <p>Nasa hiwalay na pahinang Balita sa musika ang mga balita tungkol sa musika. <a href="../music-news/?lang=tl#tl">Balita sa musika</a></p>
+      <article id="v5147-tl" aria-labelledby="h3-v5147-tl">
+        <h3 id="h3-v5147-tl">Test build ng Serena: naayos ang pag-crash sa voice mode, bagong boses na chibi-tts, at mga password field (5.14.3 hanggang 5.14.7)</h3>
+        <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
+        <ul class="points">
+          <li>Naayos na ang pag-crash kapag pinapalitan ang voice mode, na hindi nawawala kahit i-restart. Kapag pumalya ang isang voice engine, hindi na magsasara si Serena: babalik ito sa boses ng Google at magpapatuloy sa pagbasa. Sa pagbukas, hindi na gagamitin ang boses na nag-crash dati; babalik ito sa boses ng Google.</li>
+          <li>Kokoro: ang mga mode na may pangalang Kokoro ay hindi pala talaga gumagamit ng Kokoro. Ngayon ay Kokoro na talaga ang nagbabasa, at kapag pinili ang mode, magsisimula ang pag-download na mga 330 MB.</li>
+          <li>Meta MMS: walang boses na Japanese sa pinagkukunan ni Serena, kaya hindi na ipinapasa sa MMS ang Japanese. Boses ng lalaki lang ang Tagalog sa MMS, kaya boses ng babae ng Google ang babasa ng Tagalog.</li>
+          <li>Piper: tapat nang sinasabi ng pangalan ng mode na walang boses na Japanese, Tagalog o Cebuano ang Piper. Kapag pinili ito, magsisimula ang pag-download ng boses na Ingles.</li>
+          <li>Bagong boses na chibi-tts: isang napakaliit na voice mode para sa Japanese lang (ang boses ay si mio). Sa unang pagpili, mga 10 MB ang ida-download. Ang ibang wika ay babasahin ng karaniwang boses.</li>
+          <li>Mga password at PIN field: sasabihin ni Serena na &quot;Protektadong field&quot; at bilang lang ng bullet ang sasabihin, hindi ang laman. Bawat titik na ita-type ay may tunog na parang pagpindot sa keypad ng kaha de yero. Binabasa pa rin ang mga key ng on-screen keyboard sa ilalim ng daliri mo.</li>
+          <li>Naayos ang pahina ng test build na minsan ay naiiwang walang laman.</li>
+        </ul>
+        <p>Hindi pa ito nasusubukan sa totoong telepono. Sabihin sa amin kung may hindi gumagana. Mula sa test build na 5.14.1 pataas, mai-install ito nang patong.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
       <article id="v5142-tl" aria-labelledby="h3-v5142-tl">
         <h3 id="h3-v5142-tl">Test build ng Serena: subtitle, tunog at vibration ng progreso, at pagpili ng boses (5.14.2)</h3>
         <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
@@ -419,6 +464,21 @@
     <section id="ceb" lang="ceb" aria-labelledby="h-ceb">
       <h2 id="h-ceb">Balita sa app (Cebuano)</h2>
       <p>Ang mga balita bahin sa musika anaa sa laing panid nga Balita sa musika. <a href="../music-news/?lang=ceb#ceb">Balita sa musika</a></p>
+      <article id="v5147-ceb" aria-labelledby="h3-v5147-ceb">
+        <h3 id="h3-v5147-ceb">Test build sa Serena: naayo ang pag-crash sa voice mode, bag-ong tingog nga chibi-tts, ug mga password field (5.14.3 hangtod 5.14.7)</h3>
+        <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
+        <ul class="points">
+          <li>Naayo na ang pag-crash kung ilisan ang voice mode, nga dili mawala bisan i-restart. Kung mapakyas ang usa ka voice engine, dili na mosira si Serena: mobalik kini sa tingog sa Google ug magpadayon sa pagbasa. Sa pag-abli, dili na gamiton ang tingog nga nag-crash kaniadto; mobalik kini sa tingog sa Google.</li>
+          <li>Kokoro: ang mga mode nga adunay ngalan nga Kokoro wala diay mogamit og Kokoro. Karon Kokoro na gyud ang mobasa, ug kung pilion ang mode, magsugod ang pag-download nga mga 330 MB.</li>
+          <li>Meta MMS: walay tingog nga Japanese sa gigikanan ni Serena, busa dili na ipasa sa MMS ang Japanese. Tingog sa lalaki ra ang Tagalog sa MMS, busa tingog sa babaye sa Google ang mobasa sa Tagalog.</li>
+          <li>Piper: matinud-anon na nga giingon sa ngalan sa mode nga walay tingog nga Japanese, Tagalog o Cebuano ang Piper. Kung pilion kini, magsugod ang pag-download sa tingog nga English.</li>
+          <li>Bag-ong tingog nga chibi-tts: usa ka gamay kaayo nga voice mode para sa Japanese ra (ang tingog kay si mio). Sa unang pagpili, mga 10 MB ang i-download. Ang ubang pinulongan basahon sa naandan nga tingog.</li>
+          <li>Mga password ug PIN field: moingon si Serena og &quot;Giprotektahan nga field&quot; ug ihap ra sa bullet ang isulti, dili ang sulod. Matag letra nga i-type adunay tingog nga sama sa pagpindot sa keypad sa kaha de yero. Gibasa gihapon ang mga key sa on-screen keyboard ilalom sa imong tudlo.</li>
+          <li>Naayo ang panid sa test build nga usahay mabiyaan nga walay sulod.</li>
+        </ul>
+        <p>Wala pa kini masulayi sa tinuod nga telepono. Sultihi kami kung adunay dili mogana. Gikan sa test build nga 5.14.1 pataas, ma-install kini nga patong.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (moabli sa bag-ong tab)</span></a></p>
+      </article>
       <article id="v5142-ceb" aria-labelledby="h3-v5142-ceb">
         <h3 id="h3-v5142-ceb">Test build sa Serena: subtitle, tingog ug pag-uyog sa pag-uswag, ug pagpili sa tingog (5.14.2)</h3>
         <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
@@ -535,6 +595,21 @@
     <section id="es" lang="es" aria-labelledby="h-es">
       <h2 id="h-es">Noticias de las apps</h2>
       <p>Las noticias de música están en la página aparte Noticias de música. <a href="../music-news/?lang=es#es">Noticias de música</a></p>
+      <article id="v5147-es" aria-labelledby="h3-v5147-es">
+        <h3 id="h3-v5147-es">Versión de prueba de Serena: corregido el cierre al cambiar el modo de voz, nueva voz chibi-tts y campos de contraseña (5.14.3 a 5.14.7)</h3>
+        <p class="date"><time datetime="2026-12-23">23 de diciembre de 2026</time></p>
+        <ul class="points">
+          <li>Corregido el cierre de la app al cambiar el modo de voz, que seguía ocurriendo aunque se reiniciara. Si un motor de voz falla, Serena ya no se cierra: vuelve a la voz de Google y sigue leyendo. Al iniciar, no vuelve a usar una voz que falló antes; usa la voz de Google.</li>
+          <li>Kokoro: los modos con el nombre Kokoro en realidad no usaban Kokoro. Ahora leen de verdad con Kokoro, y al elegir el modo empieza la descarga de unos 330 MB.</li>
+          <li>Meta MMS: la fuente que usa Serena no tiene voz japonesa, así que el japonés ya no se envía a MMS. MMS solo tiene una voz masculina en tagalo, así que el tagalo se lee con la voz femenina de Google.</li>
+          <li>Piper: el nombre del modo ahora dice con honestidad que Piper no tiene voces en japonés, tagalo ni cebuano. Al elegirlo empieza la descarga de la voz en inglés.</li>
+          <li>Nueva voz chibi-tts: un modo de voz muy pequeño, solo para japonés (la voz es mio). La primera vez que lo eliges se descargan unos 10 MB. Los demás idiomas se leen con la voz habitual.</li>
+          <li>Campos de contraseña y PIN: Serena dice «Campo protegido» y solo indica cuántos puntos hay, nunca el contenido. Cada carácter escrito suena como pulsar el teclado de una caja fuerte. Las teclas del teclado en pantalla se siguen leyendo bajo el dedo.</li>
+          <li>Corregido que la página de la versión de prueba a veces quedara vacía.</li>
+        </ul>
+        <p>Todavía no se ha probado en un teléfono real. Avísanos si algo no funciona. Desde la versión de prueba 5.14.1 en adelante, se instala encima.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
       <article id="v5142-es" aria-labelledby="h3-v5142-es">
         <h3 id="h3-v5142-es">Versión de prueba de Serena: subtítulos, sonidos y vibración de progreso, y elección de voz (5.14.2)</h3>
         <p class="date"><time datetime="2026-12-23">23 de diciembre de 2026</time></p>
