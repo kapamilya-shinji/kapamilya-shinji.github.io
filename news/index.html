@@ -71,6 +71,53 @@
     <section id="ja" lang="ja" aria-labelledby="h-ja">
       <h2 id="h-ja">アプリのお知らせ</h2>
       <p>音楽のお知らせは、別の「音楽のお知らせ」のページにあります。 <a href="../music-news/?lang=ja#ja">音楽のお知らせ</a></p>
+      <article id="ai-real-5140-ja" aria-labelledby="h3-ai-real-5140-ja">
+        <h3 id="h3-ai-real-5140-ja">セレナが新しくなりました（バージョン 5.14.0）</h3>
+        <p class="date"><time datetime="2026-12-23">2026年12月23日</time></p>
+        <p>最初に、お詫びがあります。</p>
+        <p>これまでのセレナには、「AI」と名前の付いた機能がたくさんありました。でも正直に言うと、その多くは名前だけでした。画面の色の平均を言っていただけだったり、決まった文を組み合わせていただけだったりして、本当のAIは動いていませんでした。</p>
+        <p>実際とは違うものを「AI」と呼んで皆さんに届けていたことを、心からお詫びします。原因は、開発者である私自身が未熟だったことです。中身をきちんと確かめないまま、名前を先に付けてしまいました。</p>
+        <p>このバージョンから、「AI」と付いた機能を本物のAIで動くように作り直しました。</p>
+        <ul class="points">
+          <li>スマホの中で動くAI：Google の Gemma 4 を使います。画面や写真は外に送らず、すべてスマホの中で処理します。</li>
+          <li>2つの大きさから選べます：軽くて速い E2B（約2.6GB、最初はこちら）と、より詳しく説明できる E4B（約3.7GB）を、設定でいつでも切り替えられます。モデルは選んだときにだけ、大きさをお知らせしてからダウンロードします。</li>
+          <li>意味で比べるAI：文字の見た目ではなく、意味の近さで比べる EmbeddingGemma 2 を使うようにしました。</li>
+          <li>AI副音声やカメラの機能：画面や写真を実際に見て説明するようになりました。</li>
+        </ul>
+        <h4>新しい機能</h4>
+        <ul class="points">
+          <li>名前の無いボタンに、AIがアイコンを見て名前を付けます。次からはその名前で読みます。アイコンがどんな絵なのかも聞けます。</li>
+          <li>画面に質問できます。「この画面に何がある？」「送信ボタンはどこ？」と聞くと答えます。</li>
+          <li>画面が切り替わったとき、前と変わったところだけをAIがまとめて伝えます。</li>
+          <li>話しかけられる音声アシスタントが入りました。画面のことを聞けば答え、「メールを開いて、いちばん新しいのを読んで」のように頼めば、代わりに操作します。送信、削除、決済の前には、必ず確認してから押します。いつでも止められます。</li>
+          <li>アプリの中から、不具合をメールで送れるようになりました。送る前に中身を読み上げて確認します。画面の文字を添えるかどうかは、自分で選べます。</li>
+        </ul>
+        <h4>そのほかに直したところ</h4>
+        <ul class="points">
+          <li>権限を確認する画面やダイアログが読まれないことがあったのを直しました。</li>
+          <li>動画の字幕を拾いやすくしました。</li>
+          <li>Kokoro、Piper、Meta MMS の声がダウンロードできなかったのを直しました。</li>
+          <li>セレナメールの「Google でログイン」の仕組みを作り直しました。アプリパスワードは、自分で選んだときだけ使います。</li>
+          <li>漢字の詳しい説明と文字入力の予測は、AIではなく内蔵の辞書で動いているので、名前から「AI」を外しました。</li>
+        </ul>
+        <p>このバージョンはまだテスト版で、実際のスマホでの確認はこれからです。うまく動かないところがあれば、教えてください。これからは、名前ではなく中身でお応えしていきます。</p>
+        <p>開発者 Shinji Sakiyama</p>
+        <p>テスト版は仮の鍵で署名しているので、入れるときは今のアプリをいったんアンインストールしてください。AIを使うには、セレナの「オンデバイスAI（Gemma 4）」の設定でモデルをダウンロードします。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
+      <article id="dialogs-captions-ja" aria-labelledby="h3-dialogs-captions-ja">
+        <h3 id="h3-dialogs-captions-ja">セレナのテスト版で、許可の確認やダイアログ、動画の字幕が読みやすくなりました</h3>
+        <p class="date"><time datetime="2026-12-23">2026年12月23日</time></p>
+        <p>Kapamilya Serena 本体のテスト版に、次の変更が入りました。</p>
+        <ul class="points">
+          <li>許可の確認：アプリが「カメラを使ってもいいですか」などと聞いてくる画面を、セレナが読めるようにしました。Android 16 では、読み上げアプリと名乗っていないアプリにはこの画面のボタンが見えなくなるため、セレナが読み上げアプリであることをはっきり伝えるようにしました。</li>
+          <li>ダイアログ：画面が切り替わる途中で読み上げが止まることや、同じダイアログを開き直したときに黙ってしまうことを直しました。ダイアログの中で「許可しない」などへ移動しても、勝手に「許可」へ戻らなくなりました。ダイアログらしい名前を持たない小さな窓もダイアログとして読み、中の項目へ移動します。</li>
+          <li>開発者向けオプション：設定の開発者向けオプションの画面で、セレナが勝手に戻ったりキャンセルを押したりすることがあったのを直しました。止めるのは、ワイヤレスデバッグの許可を求める確認だけです。</li>
+          <li>動画の字幕：3本指の右フリックで始める実況で、縦画面の動画の字幕も拾えるようにしました。字幕が変わったらすぐ、字幕だけを読みます。画面の撮影を禁止しているアプリでは、字幕を読めないことを一度お知らせします。</li>
+        </ul>
+        <p>いまはテスト版にだけ入っていて、実際のスマートフォンでの確認はまだこれからです。テスト版は仮の鍵で署名しているので、入れるときは今のアプリをいったんアンインストールしてください。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
       <article id="phone-sounds-calls-ja" aria-labelledby="h3-phone-sounds-calls-ja">
         <h3 id="h3-phone-sounds-calls-ja">電話アプリとセレナのテスト版に、新しい通話機能と音が入りました</h3>
         <p class="date"><time datetime="2026-12-20">2026年12月20日</time></p>
@@ -117,6 +164,53 @@
     <section id="en" lang="en" aria-labelledby="h-en">
       <h2 id="h-en">App news</h2>
       <p>Music news is on the separate Music news page. <a href="../music-news/?lang=en#en">Music news</a></p>
+      <article id="ai-real-5140-en" aria-labelledby="h3-ai-real-5140-en">
+        <h3 id="h3-ai-real-5140-en">What&#x27;s new in Serena (version 5.14.0)</h3>
+        <p class="date"><time datetime="2026-12-23">December 23, 2026</time></p>
+        <p>First, I owe you an apology.</p>
+        <p>Until now, Serena had many features with &quot;AI&quot; in their names. To be honest, most of them were AI in name only. Some only announced the average color of the screen, and others only combined fixed sentences. No real AI was running.</p>
+        <p>I sincerely apologize for calling something &quot;AI&quot; that was not, and delivering it to you that way. The cause was my own inexperience as the developer. I gave things names before properly checking what was inside.</p>
+        <p>From this version, the features labeled &quot;AI&quot; have been rebuilt to run on real AI.</p>
+        <ul class="points">
+          <li>AI that runs on your phone: Serena uses Google&#x27;s Gemma 4. Your screen and photos are never sent anywhere; everything is processed on your phone.</li>
+          <li>Two sizes to choose from: the light and fast E2B (about 2.6 GB, used first) and the more detailed E4B (about 3.7 GB). You can switch between them at any time in settings. A model is downloaded only when you choose it, after Serena tells you its size.</li>
+          <li>AI that compares meaning: Serena now uses EmbeddingGemma 2, which compares how close texts are in meaning, not how they look.</li>
+          <li>AI audio description and camera features: they now actually look at the screen or photo and describe it.</li>
+        </ul>
+        <h4>New features</h4>
+        <ul class="points">
+          <li>For buttons without a name, the AI looks at the icon and gives them a name. From then on, Serena reads that name. You can also ask what the icon looks like.</li>
+          <li>You can ask about the screen. Ask &quot;What&#x27;s on this screen?&quot; or &quot;Where is the send button?&quot; and Serena answers.</li>
+          <li>When the screen changes, the AI tells you only what is different from the previous screen.</li>
+          <li>A voice assistant you can talk to. Ask about the screen and it answers; ask something like &quot;Open my mail and read the newest one&quot; and it operates the phone for you. It always asks you before pressing anything that sends, deletes or pays. You can stop it at any time.</li>
+          <li>You can now send a problem report by email from inside the app. Before sending, Serena reads the report aloud and asks you. You choose whether to include the screen text.</li>
+        </ul>
+        <h4>Other fixes</h4>
+        <ul class="points">
+          <li>Fixed permission screens and dialogs sometimes not being read.</li>
+          <li>Video captions are easier to pick up.</li>
+          <li>Fixed the Kokoro, Piper and Meta MMS voices failing to download.</li>
+          <li>Rebuilt &quot;Sign in with Google&quot; in Serena Mail. An app password is used only if you choose it yourself.</li>
+          <li>The detailed kanji explanations and typing suggestions run on the built-in dictionary, not AI, so &quot;AI&quot; has been removed from their names.</li>
+        </ul>
+        <p>This version is still a test version, and it has not yet been checked on real phones. If something does not work well, please let me know. From now on, I will answer with substance, not names.</p>
+        <p>Developer, Shinji Sakiyama</p>
+        <p>The test build is signed with a temporary key, so uninstall the current app before installing it. To use the AI, download a model in Serena&#x27;s &quot;On-device AI (Gemma 4)&quot; settings.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
+      <article id="dialogs-captions-en" aria-labelledby="h3-dialogs-captions-en">
+        <h3 id="h3-dialogs-captions-en">The Serena test build reads permission prompts, dialogs and video captions better</h3>
+        <p class="date"><time datetime="2026-12-23">December 23, 2026</time></p>
+        <p>The test build of Kapamilya Serena has these changes:</p>
+        <ul class="points">
+          <li>Permission prompts: Serena can now read the screen where an app asks, for example, whether it may use the camera. On Android 16, apps that do not identify themselves as screen readers cannot see the buttons on this screen, so Serena now states clearly that it is a screen reader.</li>
+          <li>Dialogs: We fixed reading that stopped while the screen was changing, and silence when the same dialog was opened again. If you move to "Don't allow" or another button inside a dialog, you are no longer sent back to "Allow". Small windows without a dialog name are now read as dialogs too, and focus moves inside them.</li>
+          <li>Developer options: We fixed Serena going back or pressing Cancel by itself on the Developer options screen. It now blocks only the prompt that asks to allow wireless debugging.</li>
+          <li>Video captions: In the live narration that you start by swiping right with three fingers, captions of videos in portrait are now picked up too. When a caption changes, Serena reads just the caption, right away. In apps that forbid screen capture, Serena says once that captions cannot be read.</li>
+        </ul>
+        <p>For now this is only in the test build, and it has not been tried on a real phone yet. The test build is signed with a temporary key, so uninstall the current app before installing it.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
       <article id="phone-sounds-calls-en" aria-labelledby="h3-phone-sounds-calls-en">
         <h3 id="h3-phone-sounds-calls-en">New calling features and sounds in the test builds of the phone app and Serena</h3>
         <p class="date"><time datetime="2026-12-20">December 20, 2026</time></p>
@@ -163,6 +257,53 @@
     <section id="tl" lang="tl" aria-labelledby="h-tl">
       <h2 id="h-tl">Balita sa app (Tagalog)</h2>
       <p>Nasa hiwalay na pahinang Balita sa musika ang mga balita tungkol sa musika. <a href="../music-news/?lang=tl#tl">Balita sa musika</a></p>
+      <article id="ai-real-5140-tl" aria-labelledby="h3-ai-real-5140-tl">
+        <h3 id="h3-ai-real-5140-tl">Bago na ang Serena (bersyon 5.14.0)</h3>
+        <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
+        <p>Una sa lahat, may hihingin akong paumanhin.</p>
+        <p>Hanggang ngayon, maraming feature ang Serena na may &quot;AI&quot; sa pangalan. Pero sa totoo lang, karamihan sa mga iyon ay pangalan lang. May sinasabi lang ang karaniwang kulay ng screen, at may pinagdudugtong lang ang mga nakatakdang pangungusap. Walang totoong AI na gumagana.</p>
+        <p>Taos-puso akong humihingi ng paumanhin sa pagtawag na &quot;AI&quot; sa isang bagay na hindi naman, at sa paghahatid nito sa inyo nang ganoon. Ang dahilan ay ang sarili kong kakulangan sa karanasan bilang developer. Nilagyan ko muna ng pangalan ang mga bagay bago ko maayos na sinuri ang laman.</p>
+        <p>Mula sa bersyong ito, muling binuo ang mga feature na may &quot;AI&quot; para gumana sa totoong AI.</p>
+        <ul class="points">
+          <li>AI na gumagana sa loob ng iyong telepono: Gamit ng Serena ang Gemma 4 ng Google. Hindi ipinapadala kahit saan ang iyong screen at mga larawan; lahat ay pinoproseso sa loob ng telepono.</li>
+          <li>Dalawang laki na mapagpipilian: ang magaan at mabilis na E2B (mga 2.6 GB, ito ang una) at ang mas detalyadong E4B (mga 3.7 GB). Maaari mong palitan anumang oras sa settings. Dina-download lang ang model kapag pinili mo ito, pagkatapos sabihin ang laki nito.</li>
+          <li>AI na naghahambing ng kahulugan: Gumagamit na ang Serena ng EmbeddingGemma 2, na naghahambing kung gaano kalapit ang kahulugan ng mga teksto, hindi ang itsura nila.</li>
+          <li>AI audio description at mga feature ng camera: Talagang tinitingnan na nila ang screen o larawan at inilalarawan ito.</li>
+        </ul>
+        <h4>Mga bagong feature</h4>
+        <ul class="points">
+          <li>Sa mga button na walang pangalan, tinitingnan ng AI ang icon at binibigyan ito ng pangalan. Mula noon, iyon na ang babasahin ng Serena. Maaari mo ring itanong kung ano ang itsura ng icon.</li>
+          <li>Maaari kang magtanong tungkol sa screen. Itanong ang &quot;Ano ang nasa screen na ito?&quot; o &quot;Nasaan ang send button?&quot; at sasagot ang Serena.</li>
+          <li>Kapag nagbago ang screen, sasabihin ng AI ang mga nagbago lang mula sa naunang screen.</li>
+          <li>Isang voice assistant na makakausap mo. Magtanong tungkol sa screen at sasagot ito; humiling ng tulad ng &quot;Buksan ang mail ko at basahin ang pinakabago&quot; at ito ang magpapatakbo ng telepono para sa iyo. Lagi itong magtatanong muna sa iyo bago pumindot ng anumang nagpapadala, nagbubura o nagbabayad. Maaari mo itong ihinto anumang oras.</li>
+          <li>Maaari ka nang magpadala ng ulat ng problema sa email mula sa loob ng app. Bago ipadala, babasahin ito ni Serena nang malakas at magtatanong muna sa iyo. Ikaw ang pipili kung isasama ang teksto ng screen.</li>
+        </ul>
+        <h4>Iba pang naayos</h4>
+        <ul class="points">
+          <li>Naayos ang mga screen ng pahintulot at mga dialog na minsan ay hindi nababasa.</li>
+          <li>Mas madali nang makuha ang subtitle ng video.</li>
+          <li>Naayos ang hindi pag-download ng mga boses na Kokoro, Piper at Meta MMS.</li>
+          <li>Inayos muli ang &quot;Mag-sign in gamit ang Google&quot; sa Serena Mail. Gagamitin lang ang app password kung ikaw mismo ang pipili nito.</li>
+          <li>Ang detalyadong paliwanag ng kanji at ang mungkahi sa pagta-type ay gumagana gamit ang built-in na diksiyonaryo, hindi AI, kaya tinanggal na ang &quot;AI&quot; sa pangalan nila.</li>
+        </ul>
+        <p>Test version pa lang ito, at hindi pa nasusuri sa totoong telepono. Kung may hindi gumagana nang maayos, pakisabi sa akin. Mula ngayon, sasagot ako sa pamamagitan ng laman, hindi ng pangalan.</p>
+        <p>Developer, Shinji Sakiyama</p>
+        <p>Naka-sign ang test build gamit ang pansamantalang key, kaya i-uninstall muna ang kasalukuyang app bago ito i-install. Para magamit ang AI, mag-download ng model sa setting na &quot;On-device AI (Gemma 4)&quot; ng Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
+      <article id="dialogs-captions-tl" aria-labelledby="h3-dialogs-captions-tl">
+        <h3 id="h3-dialogs-captions-tl">Mas nababasa na sa test build ng Serena ang mga tanong sa pahintulot, mga dialog, at subtitle ng video</h3>
+        <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
+        <p>May mga bagong pagbabago sa test build ng Kapamilya Serena:</p>
+        <ul class="points">
+          <li>Mga tanong sa pahintulot: Nababasa na ng Serena ang screen kung saan nagtatanong ang isang app, halimbawa, kung puwede nitong gamitin ang camera. Sa Android 16, hindi nakikita ang mga button ng screen na ito ng mga app na hindi nagpapakilalang screen reader, kaya malinaw na ngayong sinasabi ng Serena na screen reader ito.</li>
+          <li>Mga dialog: Inayos namin ang paghinto ng pagbasa habang nagpapalit ang screen, at ang pananahimik kapag binuksan muli ang parehong dialog. Kapag lumipat ka sa "Huwag payagan" o ibang button sa loob ng dialog, hindi ka na ibinabalik sa "Payagan". Binabasa na rin bilang dialog ang maliliit na window na walang pangalang pang-dialog, at lumilipat ang focus sa loob nito.</li>
+          <li>Developer options: Inayos namin ang kusang pagbalik o pagpindot ng Serena sa "Cancel" sa screen ng Developer options. Ang tanong lang na humihingi ng pahintulot para sa wireless debugging ang hinaharangan nito.</li>
+          <li>Subtitle ng video: Sa live na paglalarawan na sinisimulan sa pag-swipe pakanan gamit ang tatlong daliri, nakukuha na rin ang subtitle ng video na naka-portrait. Kapag nagbago ang subtitle, agad na binabasa ang subtitle lang. Sa mga app na nagbabawal ng pagkuha ng screen, minsan naming sinasabi na hindi mabasa ang subtitle.</li>
+        </ul>
+        <p>Nasa test build pa lang ito, at hindi pa nasusubukan sa totoong telepono. Pansamantalang susi ang ginamit sa pag-sign ng test build, kaya i-uninstall muna ang kasalukuyang app bago ito i-install.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
       <article id="phone-sounds-calls-tl" aria-labelledby="h3-phone-sounds-calls-tl">
         <h3 id="h3-phone-sounds-calls-tl">Bagong tawag at mga tunog sa test build ng phone app at ng Serena</h3>
         <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
@@ -209,6 +350,53 @@
     <section id="ceb" lang="ceb" aria-labelledby="h-ceb">
       <h2 id="h-ceb">Balita sa app (Cebuano)</h2>
       <p>Ang mga balita bahin sa musika anaa sa laing panid nga Balita sa musika. <a href="../music-news/?lang=ceb#ceb">Balita sa musika</a></p>
+      <article id="ai-real-5140-ceb" aria-labelledby="h3-ai-real-5140-ceb">
+        <h3 id="h3-ai-real-5140-ceb">Bag-o na ang Serena (bersyon 5.14.0)</h3>
+        <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
+        <p>Una sa tanan, aduna koy pangayoon nga pasaylo.</p>
+        <p>Hangtod karon, daghang feature ang Serena nga adunay &quot;AI&quot; sa ngalan. Apan sa tinuod lang, kadaghanan niini ngalan ra. Ang uban nagsulti lang sa kasagarang kolor sa screen, ug ang uban nagdugtong lang sa mga pirmeng tudling-pulong. Walay tinuod nga AI nga nagdagan.</p>
+        <p>Kinasingkasing kong mangayo og pasaylo sa pagtawag og &quot;AI&quot; sa butang nga dili man, ug sa paghatod niini kaninyo sa ingon. Ang hinungdan mao ang akong kaugalingong kakulang sa kasinatian isip developer. Gibutangan nako og ngalan ang mga butang sa wala pa nako maayong susiha ang sulod.</p>
+        <p>Sugod niini nga bersyon, gitukod pag-usab ang mga feature nga adunay &quot;AI&quot; aron modagan sa tinuod nga AI.</p>
+        <ul class="points">
+          <li>AI nga modagan sulod sa imong telepono: Gamiton sa Serena ang Gemma 4 sa Google. Dili ipadala bisan asa ang imong screen ug mga litrato; ang tanan iproseso sulod sa telepono.</li>
+          <li>Duha ka gidak-on nga mapilian: ang gaan ug paspas nga E2B (mga 2.6 GB, kini ang una) ug ang mas detalyado nga E4B (mga 3.7 GB). Mahimo nimo kining ilisan bisan kanus-a sa settings. I-download lang ang model kung imo kining pilion, human isulti ang gidak-on niini.</li>
+          <li>AI nga nagtandi sa kahulogan: Gigamit na sa Serena ang EmbeddingGemma 2, nga nagtandi kung unsa ka duol ang kahulogan sa mga teksto, dili ang ilang hitsura.</li>
+          <li>AI audio description ug mga feature sa camera: Tinuod na nilang tan-awon ang screen o litrato ug ihulagway kini.</li>
+        </ul>
+        <h4>Mga bag-ong feature</h4>
+        <ul class="points">
+          <li>Sa mga button nga walay ngalan, tan-awon sa AI ang icon ug hatagan kini og ngalan. Sukad niadto, kana na ang basahon sa Serena. Mahimo usab nimong pangutan-on kung unsa ang hitsura sa icon.</li>
+          <li>Mahimo kang mangutana bahin sa screen. Pangutan-a ang &quot;Unsay naa niini nga screen?&quot; o &quot;Asa man ang send button?&quot; ug motubag ang Serena.</li>
+          <li>Kung mausab ang screen, isulti sa AI ang mga nausab lang gikan sa miaging screen.</li>
+          <li>Usa ka voice assistant nga imong makaestorya. Pangutana bahin sa screen ug motubag kini; paghangyo sama sa &quot;Ablihi ang akong mail ug basaha ang pinakabag-o&quot; ug kini ang mopadagan sa telepono para nimo. Kanunay kini mangutana kanimo una pa mopislit sa bisan unsang magpadala, mopapas o mobayad. Mahimo nimo kining hunongon bisan kanus-a.</li>
+          <li>Makapadala na ka og report sa problema pinaagi sa email gikan sulod sa app. Sa dili pa ipadala, basahon kini ni Serena og kusog ug mangutana una kanimo. Ikaw ang mopili kung iapil ang teksto sa screen.</li>
+        </ul>
+        <h4>Uban pang naayo</h4>
+        <ul class="points">
+          <li>Naayo ang mga screen sa pagtugot ug mga dialog nga usahay dili mabasa.</li>
+          <li>Mas sayon na makuha ang subtitle sa video.</li>
+          <li>Naayo ang dili pag-download sa mga tingog nga Kokoro, Piper ug Meta MMS.</li>
+          <li>Gihimo pag-usab ang &quot;Pag-sign in gamit ang Google&quot; sa Serena Mail. Gamiton lang ang app password kung ikaw mismo ang mopili niini.</li>
+          <li>Ang detalyado nga pagpasabot sa kanji ug ang sugyot sa pag-type nagdagan gamit ang built-in nga diksyonaryo, dili AI, mao nga gikuha na ang &quot;AI&quot; sa ilang ngalan.</li>
+        </ul>
+        <p>Test version pa lang kini, ug wala pa kini masusi sa tinuod nga telepono. Kung adunay dili maayo nga modagan, palihug sultihi ko. Sukad karon, motubag ko pinaagi sa sulod, dili sa ngalan.</p>
+        <p>Developer, Shinji Sakiyama</p>
+        <p>Ang test build gipirmahan gamit ang temporaryo nga key, mao nga i-uninstall una ang karon nga app sa dili pa kini i-install. Aron magamit ang AI, pag-download og model sa setting nga &quot;On-device AI (Gemma 4)&quot; sa Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (moabli sa bag-ong tab)</span></a></p>
+      </article>
+      <article id="dialogs-captions-ceb" aria-labelledby="h3-dialogs-captions-ceb">
+        <h3 id="h3-dialogs-captions-ceb">Mas mabasa na sa test build sa Serena ang mga pangutana sa pagtugot, mga dialog, ug mga subtitle sa video</h3>
+        <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
+        <p>Adunay bag-ong mga kausaban sa test build sa Kapamilya Serena:</p>
+        <ul class="points">
+          <li>Mga pangutana sa pagtugot: Mabasa na sa Serena ang screen diin mangutana ang usa ka app, pananglitan, kung mahimo ba niining gamiton ang camera. Sa Android 16, dili makita sa mga app nga wala magpaila nga screen reader ang mga button niini nga screen, mao nga klaro na karon nga isulti sa Serena nga screen reader kini.</li>
+          <li>Mga dialog: Giayo namo ang paghunong sa pagbasa samtang nag-ilis ang screen, ug ang paghilom kung ablihan pag-usab ang samang dialog. Kung mobalhin ka sa "Ayaw tugoti" o laing button sulod sa dialog, dili ka na ibalik sa "Tugoti". Basahon na usab isip dialog ang gagmay nga window nga walay ngalan nga pang-dialog, ug mobalhin ang focus sulod niini.</li>
+          <li>Developer options: Giayo namo ang kaugalingong pagbalik o pagpislit sa Serena sa "Cancel" sa screen sa Developer options. Ang pangutana lang nga nangayo og pagtugot alang sa wireless debugging ang iyang babagan.</li>
+          <li>Mga subtitle sa video: Sa live nga paghulagway nga sugdan pinaagi sa pag-swipe pa-tuo gamit ang tulo ka tudlo, makuha na usab ang subtitle sa video nga naka-portrait. Kung mausab ang subtitle, dayon basahon ang subtitle lang. Sa mga app nga nagdili sa pagkuha sa screen, kausa namong isulti nga dili mabasa ang subtitle.</li>
+        </ul>
+        <p>Anaa pa lang kini sa test build, ug wala pa kini masulayi sa tinuod nga telepono. Temporaryo nga yawe ang gigamit sa pag-sign sa test build, mao nga i-uninstall una ang karon nga app sa dili pa kini i-install.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (maablihan sa bag-ong tab)</span></a></p>
+      </article>
       <article id="phone-sounds-calls-ceb" aria-labelledby="h3-phone-sounds-calls-ceb">
         <h3 id="h3-phone-sounds-calls-ceb">Bag-ong tawag ug mga tingog sa test build sa phone app ug sa Serena</h3>
         <p class="date"><time datetime="2026-12-20">Disyembre 20, 2026</time></p>
@@ -255,6 +443,53 @@
     <section id="es" lang="es" aria-labelledby="h-es">
       <h2 id="h-es">Noticias de las apps</h2>
       <p>Las noticias de música están en la página aparte Noticias de música. <a href="../music-news/?lang=es#es">Noticias de música</a></p>
+      <article id="ai-real-5140-es" aria-labelledby="h3-ai-real-5140-es">
+        <h3 id="h3-ai-real-5140-es">Serena se ha renovado (versión 5.14.0)</h3>
+        <p class="date"><time datetime="2026-12-23">23 de diciembre de 2026</time></p>
+        <p>Antes que nada, les debo una disculpa.</p>
+        <p>Hasta ahora, Serena tenía muchas funciones con &quot;IA&quot; en el nombre. Pero, para ser sincero, la mayoría solo eran IA de nombre. Algunas solo decían el color promedio de la pantalla y otras solo combinaban frases fijas. No funcionaba ninguna IA real.</p>
+        <p>Les pido sinceras disculpas por haber llamado &quot;IA&quot; a algo que no lo era y habérselo entregado así. La causa fue mi propia falta de experiencia como desarrollador. Puse los nombres antes de comprobar bien lo que había dentro.</p>
+        <p>Desde esta versión, las funciones con &quot;IA&quot; en el nombre se han reconstruido para funcionar con IA real.</p>
+        <ul class="points">
+          <li>IA que funciona en tu teléfono: Serena usa Gemma 4 de Google. Tu pantalla y tus fotos nunca se envían a ningún sitio; todo se procesa en el teléfono.</li>
+          <li>Dos tamaños para elegir: E2B, ligero y rápido (unos 2,6 GB, el que se usa primero), y E4B, más detallado (unos 3,7 GB). Puedes cambiar entre ellos cuando quieras en los ajustes. Un modelo solo se descarga cuando lo eliges, después de que Serena te diga su tamaño.</li>
+          <li>IA que compara significados: Serena ahora usa EmbeddingGemma 2, que compara cuánto se parecen los textos en su significado, no en su forma.</li>
+          <li>Audiodescripción con IA y funciones de cámara: ahora miran de verdad la pantalla o la foto y la describen.</li>
+        </ul>
+        <h4>Funciones nuevas</h4>
+        <ul class="points">
+          <li>En los botones sin nombre, la IA mira el icono y les pone un nombre. A partir de entonces, Serena lee ese nombre. También puedes preguntar cómo es el icono.</li>
+          <li>Puedes preguntar sobre la pantalla. Pregunta &quot;¿Qué hay en esta pantalla?&quot; o &quot;¿Dónde está el botón de enviar?&quot; y Serena responde.</li>
+          <li>Cuando cambia la pantalla, la IA te dice solo lo que ha cambiado respecto a la pantalla anterior.</li>
+          <li>Un asistente de voz con el que puedes hablar. Pregunta sobre la pantalla y te responde; pídele algo como &quot;Abre mi correo y lee el más reciente&quot; y maneja el teléfono por ti. Siempre te pregunta antes de pulsar cualquier cosa que envíe, borre o pague. Puedes detenerlo en cualquier momento.</li>
+          <li>Ahora puedes enviar un informe de problemas por correo desde la propia app. Antes de enviarlo, Serena lo lee en voz alta y te pregunta. Tú decides si incluir el texto de la pantalla.</li>
+        </ul>
+        <h4>Otras correcciones</h4>
+        <ul class="points">
+          <li>Se corrigió que a veces no se leyeran las pantallas de permisos y los cuadros de diálogo.</li>
+          <li>Ahora es más fácil captar los subtítulos de los videos.</li>
+          <li>Se corrigió que las voces Kokoro, Piper y Meta MMS no se descargaran.</li>
+          <li>Se rehízo «Iniciar sesión con Google» en Serena Mail. La contraseña de aplicación solo se usa si tú la eliges.</li>
+          <li>Las explicaciones detalladas de kanji y las sugerencias al escribir funcionan con el diccionario integrado, no con IA, así que se quitó «IA» de sus nombres.</li>
+        </ul>
+        <p>Esta versión todavía es de prueba y aún no se ha comprobado en teléfonos reales. Si algo no funciona bien, por favor avísame. De ahora en adelante, responderé con hechos, no con nombres.</p>
+        <p>Desarrollador, Shinji Sakiyama</p>
+        <p>La versión de prueba está firmada con una clave temporal, así que desinstala la app actual antes de instalarla. Para usar la IA, descarga un modelo en los ajustes «IA en el dispositivo (Gemma 4)» de Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
+      <article id="dialogs-captions-es" aria-labelledby="h3-dialogs-captions-es">
+        <h3 id="h3-dialogs-captions-es">La versión de prueba de Serena lee mejor las solicitudes de permiso, los diálogos y los subtítulos de video</h3>
+        <p class="date"><time datetime="2026-12-23">23 de diciembre de 2026</time></p>
+        <p>La versión de prueba de Kapamilya Serena trae estos cambios:</p>
+        <ul class="points">
+          <li>Solicitudes de permiso: Serena ahora puede leer la pantalla en la que una app pregunta, por ejemplo, si puede usar la cámara. En Android 16, las apps que no se identifican como lectores de pantalla no ven los botones de esa pantalla, así que Serena ahora indica claramente que es un lector de pantalla.</li>
+          <li>Diálogos: Corregimos que la lectura se detuviera mientras cambiaba la pantalla y que Serena se quedara en silencio al volver a abrir el mismo diálogo. Si pasas a "No permitir" u otro botón dentro del diálogo, ya no te devuelve a "Permitir". Las ventanas pequeñas sin nombre de diálogo también se leen como diálogos, y el foco pasa a su interior.</li>
+          <li>Opciones para desarrolladores: Corregimos que Serena volviera atrás o pulsara "Cancelar" por su cuenta en la pantalla de Opciones para desarrolladores. Ahora solo bloquea la pregunta que pide permiso para la depuración inalámbrica.</li>
+          <li>Subtítulos de video: En la narración en vivo que se inicia deslizando hacia la derecha con tres dedos, ahora también se captan los subtítulos de los videos en vertical. Cuando cambia el subtítulo, Serena lee solo el subtítulo, de inmediato. En las apps que prohíben capturar la pantalla, avisa una vez de que no se pueden leer los subtítulos.</li>
+        </ul>
+        <p>Por ahora solo está en la versión de prueba y todavía no se ha probado en un teléfono real. La versión de prueba está firmada con una clave temporal, así que desinstala primero la app actual antes de instalarla.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
       <article id="phone-sounds-calls-es" aria-labelledby="h3-phone-sounds-calls-es">
         <h3 id="h3-phone-sounds-calls-es">Nuevas llamadas y sonidos en las versiones de prueba de la app de teléfono y de Serena</h3>
         <p class="date"><time datetime="2026-12-20">20 de diciembre de 2026</time></p>
