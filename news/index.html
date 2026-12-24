@@ -71,6 +71,32 @@
     <section id="ja" lang="ja" aria-labelledby="h-ja">
       <h2 id="h-ja">アプリのお知らせ</h2>
       <p>音楽のお知らせは、別の「音楽のお知らせ」のページにあります。 <a href="../music-news/?lang=ja#ja">音楽のお知らせ</a></p>
+      <article id="v5151-ja" aria-labelledby="h3-v5151-ja">
+        <h3 id="h3-v5151-ja">セレナ 5.15.1：再起動直後に読み上げない不具合、Kokoro と Style-Bert-VITS2 の読み込み</h3>
+        <p class="date"><time datetime="2026-12-24">2026年12月24日</time></p>
+        <ul class="points">
+          <li>スマホを再起動したあと、ロックを解除するまでセレナが喋らないことがあったのを直しました。ロック中には開けない場所にある設定を読もうとして、セレナが止まっていました。声の部品が立ち上がるのを待つ時間も長くし、ロック中は Google の音声エンジンを使います。</li>
+          <li>Kokoro のモードに切り替えたときに落ちることがあったため、Kokoro の読み込みを読み上げとは別に行い、読み込みが終わるまでは Google の声で読むようにしました。落ちていた原因はまだ確かめきれていません。</li>
+          <li>Style-Bert-VITS2 を読み込むときのメモリの使い方を減らしました。読み込めないときは、メモリが足りないのか、ファイルが欠けているのかを声でお知らせし、欠けていればもう一度ダウンロードします。</li>
+          <li>Google 音声サービスのモードで、英語が思っていない声で読まれることがあったのを直しました。</li>
+          <li>セレナから不具合を送ると、声の部品のエラーと、前回セレナがどう終わったかが一緒に届くようにしました。読み上げた内容は含みません。</li>
+        </ul>
+        <p>まだ実際のスマートフォンでは確かめていません。うまく動かないところがあれば、セレナから不具合を送ってください。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
+      <article id="v5150-ja" aria-labelledby="h3-v5150-ja">
+        <h3 id="h3-v5150-ja">セレナ 5.15.0：タガログ語の声と Kokoro の修正、新しい声 VOICEVOX と Style-Bert-VITS2</h3>
+        <p class="date"><time datetime="2026-12-24">2026年12月24日</time></p>
+        <ul class="points">
+          <li>タガログ語が男の声で読まれていたのを直しました。どの音声エンジンのモードでも Google のフィリピン語の声で読み、声の高さを測って女性の声を選びます。</li>
+          <li>Kokoro の声がダウンロードできても鳴らなかったのを直しました。セレナで使っている仕組みでは Kokoro が読めるのは英語だけだったので、日本語などは Google の声で読みます。読み込みに失敗したときは、声でお知らせします。</li>
+          <li>新しい声 VOICEVOX Nemo の女声1〜6：日本語の声です。「声を選ぶ」で女声1〜6を切り替えられます。初めて選んだときに声と辞書をダウンロードします。クレジット：VOICEVOX Nemo</li>
+          <li>新しい声 Style-Bert-VITS2（お試し）：日本語のとても自然な声です。声はつくよみちゃん（CV.夢前黎）。初めて選んだときに約1.6GBをダウンロードします。メモリが6GB以上のスマホ向けで、しゃべり出すまでに時間がかかります。</li>
+          <li>アップデートのあとに出る「セレナが新しくなりました」の文が、5.14 のテスト版には入っていませんでした。5.15.0 から入っています。</li>
+        </ul>
+        <p>まだ実際のスマートフォンでは確かめていません。うまく動かないところがあれば教えてください。5.14.1 以降のテスト版からは、上書きで入ります。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
       <article id="v5147-ja" aria-labelledby="h3-v5147-ja">
         <h3 id="h3-v5147-ja">セレナのテスト版：声のモードで落ちる不具合の修正、新しい声 chibi-tts、パスワード欄の読み方（5.14.3〜5.14.7）</h3>
         <p class="date"><time datetime="2026-12-23">2026年12月23日</time></p>
@@ -202,6 +228,32 @@
     <section id="en" lang="en" aria-labelledby="h-en">
       <h2 id="h-en">App news</h2>
       <p>Music news is on the separate Music news page. <a href="../music-news/?lang=en#en">Music news</a></p>
+      <article id="v5151-en" aria-labelledby="h3-v5151-en">
+        <h3 id="h3-v5151-en">Serena 5.15.1: silent after a restart, and loading Kokoro and Style-Bert-VITS2</h3>
+        <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
+        <ul class="points">
+          <li>Fixed Serena sometimes staying silent after the phone restarts, until it is unlocked. Serena tried to read settings kept where Android does not allow access before unlock, and stopped. Serena now also waits longer for the speech engine to start, and uses Google&#x27;s speech engine while the phone is locked.</li>
+          <li>Switching to a Kokoro mode could make Serena close. Kokoro now loads separately from speaking, and Google&#x27;s voice reads until it is ready. The cause of the crash has not been confirmed yet.</li>
+          <li>Style-Bert-VITS2 now uses less memory while it loads. If it can&#x27;t load, Serena says whether memory ran out or a file is incomplete, and downloads an incomplete file again.</li>
+          <li>Fixed English sometimes being read with an unexpected voice in the Google speech service mode.</li>
+          <li>A bug report sent from Serena now includes voice engine errors and how Serena last closed. It does not include anything that was read aloud.</li>
+        </ul>
+        <p>This has not been tried on a real phone yet. If something does not work, please send a bug report from Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
+      <article id="v5150-en" aria-labelledby="h3-v5150-en">
+        <h3 id="h3-v5150-en">Serena 5.15.0: Tagalog voice and Kokoro fixed, new voices VOICEVOX and Style-Bert-VITS2</h3>
+        <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
+        <ul class="points">
+          <li>Tagalog was read with a male voice. It is now read with Google&#x27;s Filipino voice in every speech engine mode, and Serena measures each voice&#x27;s pitch to choose a female one.</li>
+          <li>The Kokoro voice downloaded but never spoke. With the engine Serena uses, Kokoro can only read English, so Japanese and other languages are read with Google&#x27;s voice. If Kokoro can&#x27;t be loaded, Serena says so.</li>
+          <li>New voices, VOICEVOX Nemo female voices 1 to 6: Japanese voices. Switch between them with &quot;Choose a voice&quot;. The voice and its dictionary are downloaded the first time you choose it. Credit: VOICEVOX Nemo</li>
+          <li>New voice, Style-Bert-VITS2 (experimental): a very natural Japanese voice. The voice is Tsukuyomi-chan (voiced by Rei Yumesaki). About 1.6 GB is downloaded the first time you choose it. It is for phones with 6 GB of memory or more, and it takes a moment before it starts speaking.</li>
+          <li>The &quot;What&#x27;s new in Serena&quot; notice shown after an update was missing from the 5.14 test builds. It is included from 5.15.0.</li>
+        </ul>
+        <p>This has not been tried on a real phone yet. Please tell us if something does not work. From the 5.14.1 test build on, it installs over the top.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
       <article id="v5147-en" aria-labelledby="h3-v5147-en">
         <h3 id="h3-v5147-en">Serena test build: voice-mode crash fixed, new voice chibi-tts, and password fields (5.14.3 to 5.14.7)</h3>
         <p class="date"><time datetime="2026-12-23">December 23, 2026</time></p>
@@ -333,6 +385,32 @@
     <section id="tl" lang="tl" aria-labelledby="h-tl">
       <h2 id="h-tl">Balita sa app (Tagalog)</h2>
       <p>Nasa hiwalay na pahinang Balita sa musika ang mga balita tungkol sa musika. <a href="../music-news/?lang=tl#tl">Balita sa musika</a></p>
+      <article id="v5151-tl" aria-labelledby="h3-v5151-tl">
+        <h3 id="h3-v5151-tl">Serena 5.15.1: tahimik pagkatapos mag-restart, at pag-load ng Kokoro at Style-Bert-VITS2</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Naayos ang minsang pananahimik ni Serena pagkatapos mag-restart ng telepono, hanggang ma-unlock ito. Sinubukang basahin ni Serena ang mga setting na nasa lugar na hindi pinapayagan ng Android bago mag-unlock, kaya ito tumigil. Mas matagal na ring naghihintay si Serena na magsimula ang speech engine, at speech engine ng Google ang gamit nito habang naka-lock ang telepono.</li>
+          <li>Maaaring magsara si Serena kapag lumipat sa Kokoro mode. Ngayon ay hiwalay nang nilo-load ang Kokoro sa pagbasa, at boses ng Google ang babasa hanggang handa ito. Hindi pa tiyak ang sanhi ng pagsara.</li>
+          <li>Mas kaunting memorya na ang gamit ng Style-Bert-VITS2 habang naglo-load. Kapag hindi ito ma-load, sasabihin ni Serena kung naubos ang memorya o kulang ang isang file, at ida-download ulit ang kulang na file.</li>
+          <li>Naayos ang minsang pagbasa ng Ingles sa hindi inaasahang boses sa Google speech service mode.</li>
+          <li>Kapag nagpadala ng ulat ng problema mula kay Serena, kasama na ang mga error ng voice engine at kung paano huling nagsara si Serena. Hindi kasama ang anumang binasa nang malakas.</li>
+        </ul>
+        <p>Hindi pa ito nasusubukan sa totoong telepono. Kung may hindi gumagana, magpadala ng ulat ng problema mula kay Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
+      <article id="v5150-tl" aria-labelledby="h3-v5150-tl">
+        <h3 id="h3-v5150-tl">Serena 5.15.0: naayos ang boses na Tagalog at ang Kokoro, mga bagong boses na VOICEVOX at Style-Bert-VITS2</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Boses ng lalaki ang bumabasa ng Tagalog. Ngayon ay boses na Filipino ng Google ang babasa nito sa bawat speech engine mode, at sinusukat ni Serena ang taas ng bawat boses para pumili ng boses ng babae.</li>
+          <li>Na-download ang boses ng Kokoro pero hindi ito nagsasalita. Sa engine na gamit ni Serena, Ingles lang ang kayang basahin ng Kokoro, kaya boses ng Google ang babasa ng Japanese at ng iba pang wika. Kapag hindi ma-load ang Kokoro, sasabihin ito ni Serena.</li>
+          <li>Mga bagong boses, VOICEVOX Nemo boses ng babae 1 hanggang 6: mga boses na Japanese. Magpalit sa pagitan nila sa &quot;Pumili ng boses&quot;. Ida-download ang boses at ang diksiyonaryo nito sa unang pagpili. Kredito: VOICEVOX Nemo</li>
+          <li>Bagong boses, Style-Bert-VITS2 (pagsubok): isang napakanatural na boses na Japanese. Ang boses ay si Tsukuyomi-chan (boses ni Rei Yumesaki). Mga 1.6 GB ang ida-download sa unang pagpili. Para ito sa mga teleponong may 6 GB na memorya o higit pa, at medyo matagal bago ito magsalita.</li>
+          <li>Wala sa mga test build ng 5.14 ang abisong &quot;Bago na ang Serena&quot; na lumalabas pagkatapos ng update. Kasama na ito mula 5.15.0.</li>
+        </ul>
+        <p>Hindi pa ito nasusubukan sa totoong telepono. Sabihin sa amin kung may hindi gumagana. Mula sa test build na 5.14.1 pataas, mai-install ito nang patong.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
       <article id="v5147-tl" aria-labelledby="h3-v5147-tl">
         <h3 id="h3-v5147-tl">Test build ng Serena: naayos ang pag-crash sa voice mode, bagong boses na chibi-tts, at mga password field (5.14.3 hanggang 5.14.7)</h3>
         <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
@@ -464,6 +542,32 @@
     <section id="ceb" lang="ceb" aria-labelledby="h-ceb">
       <h2 id="h-ceb">Balita sa app (Cebuano)</h2>
       <p>Ang mga balita bahin sa musika anaa sa laing panid nga Balita sa musika. <a href="../music-news/?lang=ceb#ceb">Balita sa musika</a></p>
+      <article id="v5151-ceb" aria-labelledby="h3-v5151-ceb">
+        <h3 id="h3-v5151-ceb">Serena 5.15.1: hilom human mag-restart, ug pag-load sa Kokoro ug Style-Bert-VITS2</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Naayo ang usahay paghilom ni Serena human mag-restart ang telepono, hangtod ma-unlock kini. Gisulayan ni Serena nga basahon ang mga setting nga anaa sa lugar nga dili tugotan sa Android sa dili pa ma-unlock, busa mihunong kini. Mas dugay na usab maghulat si Serena nga mosugod ang speech engine, ug speech engine sa Google ang gamiton niini samtang naka-lock ang telepono.</li>
+          <li>Mahimong mosira si Serena kung mobalhin sa Kokoro mode. Karon gilain na ang pag-load sa Kokoro gikan sa pagbasa, ug tingog sa Google ang mobasa hangtod andam kini. Wala pa matino ang hinungdan sa pagsira.</li>
+          <li>Mas gamay na nga memorya ang gamiton sa Style-Bert-VITS2 samtang nag-load. Kung dili kini ma-load, isulti ni Serena kung nahurot ang memorya o kulang ang usa ka file, ug i-download pag-usab ang kulang nga file.</li>
+          <li>Naayo ang usahay pagbasa sa English sa wala gidahom nga tingog sa Google speech service mode.</li>
+          <li>Kung magpadala og report sa problema gikan kang Serena, apil na ang mga error sa voice engine ug kung giunsa katapusang pagsira ni Serena. Dili apil ang bisan unsang gibasa og kusog.</li>
+        </ul>
+        <p>Wala pa kini masulayi sa tinuod nga telepono. Kung adunay dili mogana, palihug pagpadala og report sa problema gikan kang Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (moabli sa bag-ong tab)</span></a></p>
+      </article>
+      <article id="v5150-ceb" aria-labelledby="h3-v5150-ceb">
+        <h3 id="h3-v5150-ceb">Serena 5.15.0: naayo ang tingog nga Tagalog ug ang Kokoro, mga bag-ong tingog nga VOICEVOX ug Style-Bert-VITS2</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Tingog sa lalaki ang nagbasa sa Tagalog. Karon tingog nga Filipino sa Google na ang mobasa niini sa matag speech engine mode, ug sukdon ni Serena ang kataas sa matag tingog aron mopili og tingog sa babaye.</li>
+          <li>Na-download ang tingog sa Kokoro apan wala kini mosulti. Sa engine nga gigamit ni Serena, English ra ang mabasa sa Kokoro, busa tingog sa Google ang mobasa sa Japanese ug sa ubang pinulongan. Kung dili ma-load ang Kokoro, isulti kini ni Serena.</li>
+          <li>Mga bag-ong tingog, VOICEVOX Nemo tingog sa babaye 1 hangtod 6: mga tingog nga Japanese. Ilisi sila sa &quot;Pagpili og tingog&quot;. I-download ang tingog ug ang diksiyonaryo niini sa unang pagpili. Kredito: VOICEVOX Nemo</li>
+          <li>Bag-ong tingog, Style-Bert-VITS2 (pagsulay): usa ka natural kaayo nga tingog nga Japanese. Ang tingog kay si Tsukuyomi-chan (tingog ni Rei Yumesaki). Mga 1.6 GB ang i-download sa unang pagpili. Para kini sa mga telepono nga adunay 6 GB nga memorya o labaw pa, ug dugay-dugay una kini mosulti.</li>
+          <li>Wala sa mga test build sa 5.14 ang pahibalo nga &quot;Bag-o na ang Serena&quot; nga mogawas human sa update. Apil na kini sukad sa 5.15.0.</li>
+        </ul>
+        <p>Wala pa kini masulayi sa tinuod nga telepono. Sultihi kami kung adunay dili mogana. Gikan sa test build nga 5.14.1 pataas, ma-install kini nga patong.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (moabli sa bag-ong tab)</span></a></p>
+      </article>
       <article id="v5147-ceb" aria-labelledby="h3-v5147-ceb">
         <h3 id="h3-v5147-ceb">Test build sa Serena: naayo ang pag-crash sa voice mode, bag-ong tingog nga chibi-tts, ug mga password field (5.14.3 hangtod 5.14.7)</h3>
         <p class="date"><time datetime="2026-12-23">Disyembre 23, 2026</time></p>
@@ -595,6 +699,32 @@
     <section id="es" lang="es" aria-labelledby="h-es">
       <h2 id="h-es">Noticias de las apps</h2>
       <p>Las noticias de música están en la página aparte Noticias de música. <a href="../music-news/?lang=es#es">Noticias de música</a></p>
+      <article id="v5151-es" aria-labelledby="h3-v5151-es">
+        <h3 id="h3-v5151-es">Serena 5.15.1: en silencio tras reiniciar, y la carga de Kokoro y Style-Bert-VITS2</h3>
+        <p class="date"><time datetime="2026-12-24">24 de diciembre de 2026</time></p>
+        <ul class="points">
+          <li>Corregido que Serena a veces se quedara en silencio tras reiniciar el teléfono, hasta desbloquearlo. Serena intentaba leer ajustes guardados donde Android no permite acceder antes del desbloqueo, y se detenía. Ahora además espera más a que arranque el motor de voz y usa el motor de voz de Google mientras el teléfono está bloqueado.</li>
+          <li>Cambiar a un modo de Kokoro podía cerrar Serena. Ahora Kokoro se carga aparte de la lectura, y la voz de Google lee hasta que está listo. Todavía no se ha confirmado la causa del cierre.</li>
+          <li>Style-Bert-VITS2 ahora usa menos memoria al cargarse. Si no puede cargarse, Serena dice si faltó memoria o si un archivo está incompleto, y vuelve a descargar el archivo incompleto.</li>
+          <li>Corregido que el inglés a veces se leyera con una voz inesperada en el modo del servicio de voz de Google.</li>
+          <li>Un informe de error enviado desde Serena ahora incluye los errores del motor de voz y cómo se cerró Serena la última vez. No incluye nada de lo que se leyó en voz alta.</li>
+        </ul>
+        <p>Todavía no se ha probado en un teléfono real. Si algo no funciona, envía un informe de error desde Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
+      <article id="v5150-es" aria-labelledby="h3-v5150-es">
+        <h3 id="h3-v5150-es">Serena 5.15.0: corregidos la voz en tagalo y Kokoro, nuevas voces VOICEVOX y Style-Bert-VITS2</h3>
+        <p class="date"><time datetime="2026-12-24">24 de diciembre de 2026</time></p>
+        <ul class="points">
+          <li>El tagalo se leía con una voz masculina. Ahora se lee con la voz filipina de Google en todos los modos del motor de voz, y Serena mide el tono de cada voz para elegir una femenina.</li>
+          <li>La voz de Kokoro se descargaba pero nunca hablaba. Con el motor que usa Serena, Kokoro solo puede leer inglés, así que el japonés y los demás idiomas se leen con la voz de Google. Si Kokoro no se puede cargar, Serena lo dice.</li>
+          <li>Voces nuevas, voces femeninas 1 a 6 de VOICEVOX Nemo: voces en japonés. Cambia entre ellas con «Elegir una voz». La voz y su diccionario se descargan la primera vez que lo eliges. Crédito: VOICEVOX Nemo</li>
+          <li>Voz nueva, Style-Bert-VITS2 (experimental): una voz japonesa muy natural. La voz es Tsukuyomi-chan (con la voz de Rei Yumesaki). La primera vez que la eliges se descargan unos 1,6 GB. Es para teléfonos con 6 GB de memoria o más, y tarda un poco en empezar a hablar.</li>
+          <li>El aviso «Novedades de Serena» que aparece tras una actualización faltaba en las versiones de prueba 5.14. Está incluido desde la 5.15.0.</li>
+        </ul>
+        <p>Todavía no se ha probado en un teléfono real. Avísanos si algo no funciona. Desde la versión de prueba 5.14.1 en adelante, se instala encima.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
       <article id="v5147-es" aria-labelledby="h3-v5147-es">
         <h3 id="h3-v5147-es">Versión de prueba de Serena: corregido el cierre al cambiar el modo de voz, nueva voz chibi-tts y campos de contraseña (5.14.3 a 5.14.7)</h3>
         <p class="date"><time datetime="2026-12-23">23 de diciembre de 2026</time></p>
