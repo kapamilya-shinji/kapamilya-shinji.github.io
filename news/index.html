@@ -71,6 +71,66 @@
     <section id="ja" lang="ja" aria-labelledby="h-ja">
       <h2 id="h-ja">アプリのお知らせ</h2>
       <p>音楽のお知らせは、別の「音楽のお知らせ」のページにあります。 <a href="../music-news/?lang=ja#ja">音楽のお知らせ</a></p>
+      <p class="prerelease"><strong>セレナ 5.15 のテスト版は、まだプレリリースです。正式版ではなく、直しの途中のものです。</strong></p>
+      <article id="v5156-ja" aria-labelledby="h3-v5156-ja">
+        <h3 id="h3-v5156-ja">セレナ 5.15.6（プレリリース・テスト版）：音声アシスタントの勝手な操作、リアルタイム実況、シェイクの読み上げ</h3>
+        <p class="date"><time datetime="2026-12-24">2026年12月24日</time></p>
+        <ul class="points">
+          <li>音声アシスタントに「聞こえる？」のように話しかけただけで、カメラを開いて写真を撮り続けることがありました。質問には答えるだけにし、写真を撮る・カメラを開くのは、頼まれたときだけにしました。同じ操作を続けて繰り返しそうになったら止まります。</li>
+          <li>「リアルタイム実況を起動して」と頼むと、スマホのカメラアプリではなく、セレナのリアルタイム実況を開きます。</li>
+          <li>3本指の右フリックで、カメラの映像を読むか、画面の内容を読むかを選べるようにしました。もう一度同じ操作でカメラの実況を終わります。</li>
+          <li>カメラの説明では、人数、表情（喜怒哀楽など）、年代や性別の印象、髪や服の様子もお伝えします。誰なのかを当てることはしません。</li>
+          <li>スマホを振ったときの読み上げで、天気しか読まなくなっていたのを直しました。</li>
+          <li>ステータスバーで天気も読むかどうかを、セレナのアプリの設定で切り替えられます。</li>
+        </ul>
+        <p>まだ実際のスマートフォンで確かめていないところがあります。うまく動かないところがあれば、セレナから不具合を送ってください。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
+      <article id="v5155-ja" aria-labelledby="h3-v5155-ja">
+        <h3 id="h3-v5155-ja">セレナ 5.15.5（プレリリース・テスト版）：ステータスバー、Style-Bert-VITS2、AI 機能</h3>
+        <p class="date"><time datetime="2026-12-24">2026年12月24日</time></p>
+        <ul class="points">
+          <li>5.15.4 で、ステータスバーに触ると声が止まって音だけが続けて鳴る不具合がありました。5.15.5 で直しました。</li>
+          <li>Style-Bert-VITS2 が読み込めなかったのを直しました。</li>
+          <li>AI 機能が動かなかったのは、AI のモデルのファイルが新しくなり、セレナの AI 部品が古いままだったためでした。部品を新しくしました。</li>
+          <li>スマホに入っていない音声エンジン（Samsung TTS など）は、声のモードの一覧に出ません。</li>
+          <li>Style-Bert-VITS2 のモードでは、日本語はつくよみちゃん、英語は Kokoro、そのほかの言葉は Google の声で読みます。</li>
+        </ul>
+        <p>まだ実際のスマートフォンで確かめていないところがあります。うまく動かないところがあれば、セレナから不具合を送ってください。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
+      <article id="v5154-ja" aria-labelledby="h3-v5154-ja">
+        <h3 id="h3-v5154-ja">セレナ 5.15.4（プレリリース・テスト版）：AI 機能とステータスバー</h3>
+        <p class="date"><time datetime="2026-12-24">2026年12月24日</time></p>
+        <ul class="points">
+          <li>AI がうまく動かないときに、理由を声でお知らせするようにしました。リアルタイム実況が黙ったままになるのも直しました。</li>
+          <li>ステータスバーで右フリックすると、ステータスバーの中の項目を順に読むようにしました。（この版では、触ったときに声が止まる不具合が出ていました。5.15.5 で直しています。）</li>
+        </ul>
+        <p>まだ実際のスマートフォンで確かめていないところがあります。うまく動かないところがあれば、セレナから不具合を送ってください。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
+      <article id="v5153-ja" aria-labelledby="h3-v5153-ja">
+        <h3 id="h3-v5153-ja">セレナ 5.15.3（プレリリース・テスト版）：Kokoro、Style-Bert-VITS2、Gmail</h3>
+        <p class="date"><time datetime="2026-12-24">2026年12月24日</time></p>
+        <ul class="points">
+          <li>声のモードを Kokoro に切り替えたときにセレナが落ちていたのを直しました。</li>
+          <li>Style-Bert-VITS2 の読み込みでほかの部品とぶつかっていたのを直しました。</li>
+          <li>新しく入れたときと、テスト版を更新したときは、声のモードが「標準」から始まります。</li>
+          <li>Gmail のメールの一覧で、1通ずつまとめて読むようにしました。左上のメニュー（ナビゲーションドロワー）を開いている間は、その中だけを順に読みます。</li>
+        </ul>
+        <p>まだ実際のスマートフォンで確かめていないところがあります。うまく動かないところがあれば、セレナから不具合を送ってください。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
+      <article id="v5152-ja" aria-labelledby="h3-v5152-ja">
+        <h3 id="h3-v5152-ja">セレナ 5.15.2（プレリリース・テスト版）：Kokoro の読み込み</h3>
+        <p class="date"><time datetime="2026-12-24">2026年12月24日</time></p>
+        <ul class="points">
+          <li>Kokoro の声に必要な辞書の場所を渡すようにしました。</li>
+          <li>セレナが前回落ちたときの詳しい記録を、不具合の送信に含めるようにしました。読み上げた内容は含みません。</li>
+        </ul>
+        <p>まだ実際のスマートフォンで確かめていないところがあります。うまく動かないところがあれば、セレナから不具合を送ってください。</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">テスト版のページ（GitHub）<span aria-hidden="true"> ↗</span><span class="sr-only"> （新しいタブで開きます）</span></a></p>
+      </article>
       <article id="v5151-ja" aria-labelledby="h3-v5151-ja">
         <h3 id="h3-v5151-ja">セレナ 5.15.1：再起動直後に読み上げない不具合、Kokoro と Style-Bert-VITS2 の読み込み</h3>
         <p class="date"><time datetime="2026-12-24">2026年12月24日</time></p>
@@ -228,6 +288,66 @@
     <section id="en" lang="en" aria-labelledby="h-en">
       <h2 id="h-en">App news</h2>
       <p>Music news is on the separate Music news page. <a href="../music-news/?lang=en#en">Music news</a></p>
+      <p class="prerelease"><strong>The Serena 5.15 test builds are still pre-release. They are not the official release and are still being fixed.</strong></p>
+      <article id="v5156-en" aria-labelledby="h3-v5156-en">
+        <h3 id="h3-v5156-en">Serena 5.15.6 (pre-release test build): the voice assistant acting on its own, live commentary, and the shake announcement</h3>
+        <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
+        <ul class="points">
+          <li>Just asking the voice assistant something like &quot;Can you hear me?&quot; could make it open the camera and keep taking photos. Questions are now only answered, and it takes photos or opens the camera only when asked to. It stops when it is about to repeat the same action.</li>
+          <li>Asking it to &quot;start the live commentary&quot; now opens Serena&#x27;s live commentary instead of the phone&#x27;s camera app.</li>
+          <li>A three-finger swipe right now lets you choose whether to describe the camera view or the screen. The same gesture again ends the camera commentary.</li>
+          <li>Camera descriptions now also give the number of people, their expressions (happy, angry, sad and so on), the age and gender they appear to be, and their hair and clothes. Serena does not try to identify who anyone is.</li>
+          <li>Fixed shaking the phone reading only the weather.</li>
+          <li>Whether the status bar also reads the weather can be switched in the Serena app&#x27;s settings.</li>
+        </ul>
+        <p>Some of this has not been tried on a real phone yet. If something does not work, please send a bug report from Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
+      <article id="v5155-en" aria-labelledby="h3-v5155-en">
+        <h3 id="h3-v5155-en">Serena 5.15.5 (pre-release test build): the status bar, Style-Bert-VITS2 and the AI features</h3>
+        <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
+        <ul class="points">
+          <li>In 5.15.4, touching the status bar made the voice stop while sounds kept playing. This is fixed in 5.15.5.</li>
+          <li>Fixed Style-Bert-VITS2 failing to load.</li>
+          <li>The AI features were not working because the AI model files had been updated while Serena&#x27;s AI component was still old. The component has been updated.</li>
+          <li>Speech engines that are not installed on the phone (such as Samsung TTS) no longer appear in the voice mode list.</li>
+          <li>In the Style-Bert-VITS2 mode, Japanese is read by Tsukuyomi-chan, English by Kokoro, and other languages by Google&#x27;s voice.</li>
+        </ul>
+        <p>Some of this has not been tried on a real phone yet. If something does not work, please send a bug report from Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
+      <article id="v5154-en" aria-labelledby="h3-v5154-en">
+        <h3 id="h3-v5154-en">Serena 5.15.4 (pre-release test build): the AI features and the status bar</h3>
+        <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
+        <ul class="points">
+          <li>When the AI does not work, Serena now says why. Fixed the live commentary staying silent.</li>
+          <li>Swiping right in the status bar now reads the status bar items in order. (This version had a problem where the voice stopped when the status bar was touched. It is fixed in 5.15.5.)</li>
+        </ul>
+        <p>Some of this has not been tried on a real phone yet. If something does not work, please send a bug report from Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
+      <article id="v5153-en" aria-labelledby="h3-v5153-en">
+        <h3 id="h3-v5153-en">Serena 5.15.3 (pre-release test build): Kokoro, Style-Bert-VITS2 and Gmail</h3>
+        <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
+        <ul class="points">
+          <li>Fixed Serena closing when the voice mode was switched to Kokoro.</li>
+          <li>Fixed Style-Bert-VITS2 clashing with another component while loading.</li>
+          <li>After a new install, and after updating a test build, the voice mode starts on &quot;Standard&quot;.</li>
+          <li>In Gmail&#x27;s mail list, each email is now read as one item. While the menu at the top left (the navigation drawer) is open, only the items inside it are read in order.</li>
+        </ul>
+        <p>Some of this has not been tried on a real phone yet. If something does not work, please send a bug report from Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
+      <article id="v5152-en" aria-labelledby="h3-v5152-en">
+        <h3 id="h3-v5152-en">Serena 5.15.2 (pre-release test build): loading Kokoro</h3>
+        <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
+        <ul class="points">
+          <li>Kokoro is now given the location of the dictionary its voices need.</li>
+          <li>A bug report now includes details of how Serena last crashed. It does not include anything that was read aloud.</li>
+        </ul>
+        <p>Some of this has not been tried on a real phone yet. If something does not work, please send a bug report from Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Test build page (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </article>
       <article id="v5151-en" aria-labelledby="h3-v5151-en">
         <h3 id="h3-v5151-en">Serena 5.15.1: silent after a restart, and loading Kokoro and Style-Bert-VITS2</h3>
         <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
@@ -385,6 +505,66 @@
     <section id="tl" lang="tl" aria-labelledby="h-tl">
       <h2 id="h-tl">Balita sa app (Tagalog)</h2>
       <p>Nasa hiwalay na pahinang Balita sa musika ang mga balita tungkol sa musika. <a href="../music-news/?lang=tl#tl">Balita sa musika</a></p>
+      <p class="prerelease"><strong>Pre-release pa ang mga test build ng Serena 5.15. Hindi pa ito ang opisyal na bersyon at inaayos pa.</strong></p>
+      <article id="v5156-tl" aria-labelledby="h3-v5156-tl">
+        <h3 id="h3-v5156-tl">Serena 5.15.6 (pre-release na test build): kusang pagkilos ng voice assistant, live na pagsasalaysay, at pagbasa kapag inalog</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Kapag tinanong lang ang voice assistant ng gaya ng &quot;Naririnig mo ba ako?&quot;, minsan binubuksan nito ang camera at patuloy na kumukuha ng litrato. Sinasagot na lang nito ngayon ang mga tanong, at kumukuha lang ito ng litrato o nagbubukas ng camera kapag hiniling. Humihinto ito kapag uulitin sana nito ang parehong kilos.</li>
+          <li>Kapag hiniling na &quot;simulan ang live na pagsasalaysay,&quot; binubuksan na nito ang live na pagsasalaysay ni Serena sa halip na ang camera app ng telepono.</li>
+          <li>Sa pag-swipe pakanan gamit ang tatlong daliri, makakapili na kung ang nakikita ng camera o ang nasa screen ang ilalarawan. Ang parehong galaw ulit ang tatapos sa pagsasalaysay ng camera.</li>
+          <li>Sa paglalarawan ng camera, sinasabi na rin ang bilang ng tao, ang kanilang ekspresyon (masaya, galit, malungkot at iba pa), ang edad at kasariang mukhang mayroon sila, at ang kanilang buhok at damit. Hindi sinusubukan ni Serena na kilalanin kung sino sila.</li>
+          <li>Naayos ang pagbasa ng lagay ng panahon lang kapag inalog ang telepono.</li>
+          <li>Mapipili na sa mga setting ng Serena app kung babasahin din ng status bar ang lagay ng panahon.</li>
+        </ul>
+        <p>May mga bahagi pang hindi nasusubukan sa totoong telepono. Kung may hindi gumagana, magpadala ng ulat ng problema mula kay Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
+      <article id="v5155-tl" aria-labelledby="h3-v5155-tl">
+        <h3 id="h3-v5155-tl">Serena 5.15.5 (pre-release na test build): status bar, Style-Bert-VITS2 at mga AI feature</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Sa 5.15.4, kapag hinawakan ang status bar, tumitigil ang boses habang patuloy na tumutunog ang mga tunog. Naayos na ito sa 5.15.5.</li>
+          <li>Naayos ang hindi pag-load ng Style-Bert-VITS2.</li>
+          <li>Hindi gumagana ang mga AI feature dahil na-update ang mga file ng AI model habang luma pa ang AI component ni Serena. Na-update na ang component.</li>
+          <li>Hindi na lumalabas sa listahan ng voice mode ang mga speech engine na wala sa telepono (gaya ng Samsung TTS).</li>
+          <li>Sa Style-Bert-VITS2 mode, si Tsukuyomi-chan ang babasa ng Hapon, si Kokoro ang babasa ng Ingles, at boses ng Google ang babasa ng ibang wika.</li>
+        </ul>
+        <p>May mga bahagi pang hindi nasusubukan sa totoong telepono. Kung may hindi gumagana, magpadala ng ulat ng problema mula kay Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
+      <article id="v5154-tl" aria-labelledby="h3-v5154-tl">
+        <h3 id="h3-v5154-tl">Serena 5.15.4 (pre-release na test build): mga AI feature at ang status bar</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Kapag hindi gumagana nang maayos ang AI, sinasabi na ni Serena ang dahilan. Naayos ang pananahimik ng live na pagsasalaysay.</li>
+          <li>Kapag nag-swipe pakanan sa status bar, binabasa na nang sunud-sunod ang mga item sa status bar. (Sa bersyong ito, tumitigil ang boses kapag hinawakan ang status bar. Naayos na ito sa 5.15.5.)</li>
+        </ul>
+        <p>May mga bahagi pang hindi nasusubukan sa totoong telepono. Kung may hindi gumagana, magpadala ng ulat ng problema mula kay Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
+      <article id="v5153-tl" aria-labelledby="h3-v5153-tl">
+        <h3 id="h3-v5153-tl">Serena 5.15.3 (pre-release na test build): Kokoro, Style-Bert-VITS2 at Gmail</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Naayos ang pagsara ni Serena kapag inilipat ang voice mode sa Kokoro.</li>
+          <li>Naayos ang pagbabanggaan ng Style-Bert-VITS2 at ng ibang component habang naglo-load.</li>
+          <li>Pagkatapos ng bagong install, at pagkatapos mag-update ng test build, magsisimula ang voice mode sa &quot;Karaniwan&quot;.</li>
+          <li>Sa listahan ng mail sa Gmail, binabasa na ang bawat email bilang isang item. Habang bukas ang menu sa kaliwang itaas (ang navigation drawer), ang mga item lang sa loob nito ang binabasa nang sunud-sunod.</li>
+        </ul>
+        <p>May mga bahagi pang hindi nasusubukan sa totoong telepono. Kung may hindi gumagana, magpadala ng ulat ng problema mula kay Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
+      <article id="v5152-tl" aria-labelledby="h3-v5152-tl">
+        <h3 id="h3-v5152-tl">Serena 5.15.2 (pre-release na test build): pag-load ng Kokoro</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Ibinibigay na sa Kokoro ang lokasyon ng diksiyonaryong kailangan ng mga boses nito.</li>
+          <li>Kasama na sa ulat ng problema ang mga detalye kung paano huling nag-crash si Serena. Hindi kasama ang anumang binasa nang malakas.</li>
+        </ul>
+        <p>May mga bahagi pang hindi nasusubukan sa totoong telepono. Kung may hindi gumagana, magpadala ng ulat ng problema mula kay Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Pahina ng test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (magbubukas sa bagong tab)</span></a></p>
+      </article>
       <article id="v5151-tl" aria-labelledby="h3-v5151-tl">
         <h3 id="h3-v5151-tl">Serena 5.15.1: tahimik pagkatapos mag-restart, at pag-load ng Kokoro at Style-Bert-VITS2</h3>
         <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
@@ -542,6 +722,66 @@
     <section id="ceb" lang="ceb" aria-labelledby="h-ceb">
       <h2 id="h-ceb">Balita sa app (Cebuano)</h2>
       <p>Ang mga balita bahin sa musika anaa sa laing panid nga Balita sa musika. <a href="../music-news/?lang=ceb#ceb">Balita sa musika</a></p>
+      <p class="prerelease"><strong>Pre-release pa ang mga test build sa Serena 5.15. Dili pa kini ang opisyal nga bersyon ug gi-ayo pa.</strong></p>
+      <article id="v5156-ceb" aria-labelledby="h3-v5156-ceb">
+        <h3 id="h3-v5156-ceb">Serena 5.15.6 (pre-release nga test build): kaugalingong paglihok sa voice assistant, live nga pagsaysay, ug pagbasa kung gilugos</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Kung pangutan-on lang ang voice assistant og sama sa &quot;Madungog ba ko nimo?&quot;, usahay ablihan niini ang camera ug padayon nga mokuha og litrato. Tubagon na lang niini karon ang mga pangutana, ug mokuha lang kini og litrato o moabli sa camera kung gihangyo. Mohunong kini kung balikon unta niini ang parehas nga lihok.</li>
+          <li>Kung hangyoon nga &quot;sugdi ang live nga pagsaysay,&quot; ablihan na niini ang live nga pagsaysay ni Serena imbes nga ang camera app sa telepono.</li>
+          <li>Sa pag-swipe paingon sa tuo gamit ang tulo ka tudlo, makapili na kung ang makita sa camera o ang naa sa screen ang ihulagway. Ang parehas nga lihok pag-usab ang motapos sa pagsaysay sa camera.</li>
+          <li>Sa paghulagway sa camera, isulti na usab ang gidaghanon sa tawo, ang ilang ekspresyon (malipayon, nasuko, masulub-on ug uban pa), ang edad ug kinatawo nga murag naa kanila, ug ang ilang buhok ug sinina. Dili sulayan ni Serena nga ilhon kung kinsa sila.</li>
+          <li>Naayo ang pagbasa sa panahon lang kung gilugos ang telepono.</li>
+          <li>Mapili na sa mga setting sa Serena app kung basahon usab sa status bar ang panahon.</li>
+        </ul>
+        <p>Adunay mga bahin nga wala pa masulayi sa tinuod nga telepono. Kung adunay dili mogana, palihug pagpadala og report sa problema gikan kang Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (moabli sa bag-ong tab)</span></a></p>
+      </article>
+      <article id="v5155-ceb" aria-labelledby="h3-v5155-ceb">
+        <h3 id="h3-v5155-ceb">Serena 5.15.5 (pre-release nga test build): status bar, Style-Bert-VITS2 ug mga AI feature</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Sa 5.15.4, kung hikapon ang status bar, mohunong ang tingog samtang padayon nga motunog ang mga tunog. Naayo na kini sa 5.15.5.</li>
+          <li>Naayo ang dili pag-load sa Style-Bert-VITS2.</li>
+          <li>Wala mogana ang mga AI feature kay na-update ang mga file sa AI model samtang daan pa ang AI component ni Serena. Na-update na ang component.</li>
+          <li>Dili na makita sa lista sa voice mode ang mga speech engine nga wala sa telepono (sama sa Samsung TTS).</li>
+          <li>Sa Style-Bert-VITS2 mode, si Tsukuyomi-chan ang mobasa sa Hinapon, si Kokoro ang mobasa sa English, ug tingog sa Google ang mobasa sa ubang pinulongan.</li>
+        </ul>
+        <p>Adunay mga bahin nga wala pa masulayi sa tinuod nga telepono. Kung adunay dili mogana, palihug pagpadala og report sa problema gikan kang Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (moabli sa bag-ong tab)</span></a></p>
+      </article>
+      <article id="v5154-ceb" aria-labelledby="h3-v5154-ceb">
+        <h3 id="h3-v5154-ceb">Serena 5.15.4 (pre-release nga test build): mga AI feature ug ang status bar</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Kung dili mogana og maayo ang AI, isulti na ni Serena ang hinungdan. Naayo ang paghilom sa live nga pagsaysay.</li>
+          <li>Kung mag-swipe paingon sa tuo sa status bar, basahon na sunod-sunod ang mga item sa status bar. (Sa kini nga bersyon, mohunong ang tingog kung hikapon ang status bar. Naayo na kini sa 5.15.5.)</li>
+        </ul>
+        <p>Adunay mga bahin nga wala pa masulayi sa tinuod nga telepono. Kung adunay dili mogana, palihug pagpadala og report sa problema gikan kang Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (moabli sa bag-ong tab)</span></a></p>
+      </article>
+      <article id="v5153-ceb" aria-labelledby="h3-v5153-ceb">
+        <h3 id="h3-v5153-ceb">Serena 5.15.3 (pre-release nga test build): Kokoro, Style-Bert-VITS2 ug Gmail</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Naayo ang pagsira ni Serena kung gibalhin ang voice mode ngadto sa Kokoro.</li>
+          <li>Naayo ang pagbangga sa Style-Bert-VITS2 ug sa laing component samtang nag-load.</li>
+          <li>Human sa bag-ong install, ug human mag-update sa test build, mosugod ang voice mode sa &quot;Naandan&quot;.</li>
+          <li>Sa lista sa mail sa Gmail, basahon na ang matag email isip usa ka item. Samtang abli ang menu sa wala nga ibabaw (ang navigation drawer), ang mga item lang sa sulod niini ang basahon sunod-sunod.</li>
+        </ul>
+        <p>Adunay mga bahin nga wala pa masulayi sa tinuod nga telepono. Kung adunay dili mogana, palihug pagpadala og report sa problema gikan kang Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (moabli sa bag-ong tab)</span></a></p>
+      </article>
+      <article id="v5152-ceb" aria-labelledby="h3-v5152-ceb">
+        <h3 id="h3-v5152-ceb">Serena 5.15.2 (pre-release nga test build): pag-load sa Kokoro</h3>
+        <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
+        <ul class="points">
+          <li>Gihatag na sa Kokoro ang lokasyon sa diksiyonaryo nga gikinahanglan sa mga tingog niini.</li>
+          <li>Apil na sa report sa problema ang mga detalye kung giunsa katapusang pag-crash ni Serena. Dili apil ang bisan unsang gibasa og kusog.</li>
+        </ul>
+        <p>Adunay mga bahin nga wala pa masulayi sa tinuod nga telepono. Kung adunay dili mogana, palihug pagpadala og report sa problema gikan kang Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Panid sa test build (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (moabli sa bag-ong tab)</span></a></p>
+      </article>
       <article id="v5151-ceb" aria-labelledby="h3-v5151-ceb">
         <h3 id="h3-v5151-ceb">Serena 5.15.1: hilom human mag-restart, ug pag-load sa Kokoro ug Style-Bert-VITS2</h3>
         <p class="date"><time datetime="2026-12-24">Disyembre 24, 2026</time></p>
@@ -699,6 +939,66 @@
     <section id="es" lang="es" aria-labelledby="h-es">
       <h2 id="h-es">Noticias de las apps</h2>
       <p>Las noticias de música están en la página aparte Noticias de música. <a href="../music-news/?lang=es#es">Noticias de música</a></p>
+      <p class="prerelease"><strong>Las versiones de prueba de Serena 5.15 todavía son preliminares. No son la versión oficial y aún se están corrigiendo.</strong></p>
+      <article id="v5156-es" aria-labelledby="h3-v5156-es">
+        <h3 id="h3-v5156-es">Serena 5.15.6 (versión de prueba preliminar): el asistente de voz actuando por su cuenta, los comentarios en vivo y el aviso al agitar</h3>
+        <p class="date"><time datetime="2026-12-24">24 de diciembre de 2026</time></p>
+        <ul class="points">
+          <li>Con solo preguntarle al asistente de voz algo como &quot;¿Me oyes?&quot;, a veces abría la cámara y seguía tomando fotos. Ahora las preguntas solo se responden, y toma fotos o abre la cámara solo cuando se le pide. Se detiene cuando está a punto de repetir la misma acción.</li>
+          <li>Al pedirle &quot;inicia los comentarios en vivo&quot;, ahora abre los comentarios en vivo de Serena en lugar de la app de cámara del teléfono.</li>
+          <li>Con un deslizamiento de tres dedos a la derecha ahora puedes elegir si se describe lo que ve la cámara o la pantalla. El mismo gesto otra vez termina los comentarios de la cámara.</li>
+          <li>Las descripciones de la cámara ahora también dicen cuántas personas hay, sus expresiones (alegría, enojo, tristeza, etc.), la edad y el género que aparentan, y su pelo y ropa. Serena no intenta identificar a nadie.</li>
+          <li>Corregido que al agitar el teléfono solo se leyera el tiempo.</li>
+          <li>En los ajustes de la app Serena se puede elegir si la barra de estado también lee el tiempo.</li>
+        </ul>
+        <p>Parte de esto todavía no se ha probado en un teléfono real. Si algo no funciona, envía un informe de error desde Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
+      <article id="v5155-es" aria-labelledby="h3-v5155-es">
+        <h3 id="h3-v5155-es">Serena 5.15.5 (versión de prueba preliminar): la barra de estado, Style-Bert-VITS2 y las funciones de IA</h3>
+        <p class="date"><time datetime="2026-12-24">24 de diciembre de 2026</time></p>
+        <ul class="points">
+          <li>En la 5.15.4, al tocar la barra de estado la voz se detenía mientras seguían sonando sonidos. Está corregido en la 5.15.5.</li>
+          <li>Corregido que Style-Bert-VITS2 no se cargara.</li>
+          <li>Las funciones de IA no funcionaban porque los archivos del modelo de IA se habían actualizado mientras el componente de IA de Serena seguía siendo antiguo. El componente se ha actualizado.</li>
+          <li>Los motores de voz que no están instalados en el teléfono (como Samsung TTS) ya no aparecen en la lista de modos de voz.</li>
+          <li>En el modo Style-Bert-VITS2, el japonés lo lee Tsukuyomi-chan, el inglés Kokoro y los demás idiomas la voz de Google.</li>
+        </ul>
+        <p>Parte de esto todavía no se ha probado en un teléfono real. Si algo no funciona, envía un informe de error desde Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
+      <article id="v5154-es" aria-labelledby="h3-v5154-es">
+        <h3 id="h3-v5154-es">Serena 5.15.4 (versión de prueba preliminar): las funciones de IA y la barra de estado</h3>
+        <p class="date"><time datetime="2026-12-24">24 de diciembre de 2026</time></p>
+        <ul class="points">
+          <li>Cuando la IA no funciona, Serena ahora dice por qué. Corregido que los comentarios en vivo se quedaran en silencio.</li>
+          <li>Deslizar a la derecha en la barra de estado ahora lee sus elementos en orden. (Esta versión tenía un problema: la voz se detenía al tocar la barra de estado. Está corregido en la 5.15.5.)</li>
+        </ul>
+        <p>Parte de esto todavía no se ha probado en un teléfono real. Si algo no funciona, envía un informe de error desde Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
+      <article id="v5153-es" aria-labelledby="h3-v5153-es">
+        <h3 id="h3-v5153-es">Serena 5.15.3 (versión de prueba preliminar): Kokoro, Style-Bert-VITS2 y Gmail</h3>
+        <p class="date"><time datetime="2026-12-24">24 de diciembre de 2026</time></p>
+        <ul class="points">
+          <li>Corregido que Serena se cerrara al cambiar el modo de voz a Kokoro.</li>
+          <li>Corregido el choque de Style-Bert-VITS2 con otro componente al cargarse.</li>
+          <li>Tras una instalación nueva, y tras actualizar una versión de prueba, el modo de voz empieza en &quot;Estándar&quot;.</li>
+          <li>En la lista de correos de Gmail, cada correo se lee ahora como un solo elemento. Mientras el menú de arriba a la izquierda (el panel de navegación) está abierto, solo se leen en orden los elementos de dentro.</li>
+        </ul>
+        <p>Parte de esto todavía no se ha probado en un teléfono real. Si algo no funciona, envía un informe de error desde Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
+      <article id="v5152-es" aria-labelledby="h3-v5152-es">
+        <h3 id="h3-v5152-es">Serena 5.15.2 (versión de prueba preliminar): la carga de Kokoro</h3>
+        <p class="date"><time datetime="2026-12-24">24 de diciembre de 2026</time></p>
+        <ul class="points">
+          <li>Ahora se le indica a Kokoro dónde está el diccionario que necesitan sus voces.</li>
+          <li>Un informe de error ahora incluye detalles de cómo se cerró Serena por fallo la última vez. No incluye nada de lo que se leyó en voz alta.</li>
+        </ul>
+        <p>Parte de esto todavía no se ha probado en un teléfono real. Si algo no funciona, envía un informe de error desde Serena.</p>
+        <p><a href="https://github.com/kapamilya-shinji/serena/releases/tag/test-build" target="_blank" rel="noopener noreferrer">Página de la versión de prueba (GitHub)<span aria-hidden="true"> ↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></a></p>
+      </article>
       <article id="v5151-es" aria-labelledby="h3-v5151-es">
         <h3 id="h3-v5151-es">Serena 5.15.1: en silencio tras reiniciar, y la carga de Kokoro y Style-Bert-VITS2</h3>
         <p class="date"><time datetime="2026-12-24">24 de diciembre de 2026</time></p>
